@@ -1,0 +1,32 @@
+flowchart TD
+    ROOT["Personal Portfolio Root\nhttps://24b031982.freedev.app\n(Single-page static site, kk / ru / en)"]
+
+    HDR["Sticky Header & Controls"]
+    LANG["Language Switcher\ndata-testid: lang-kk, lang-ru, lang-en\nUpdates html lang + localStorage"]
+    MENU["Mobile Menu Toggle\ndata-testid: menu\nCollapsible drawer <= 768px"]
+
+    S1["Section: intro\ndata-section='intro'\nBio, Categorized Skills, 3D Tech Icon Cloud"]
+    S2["Section: education\ndata-section='education'\nKBTU (IS, 3rd yr) & Lyceum No. 178 Almaty"]
+    S3["Section: subjects\ndata-section='subjects'\n8 Completed KBTU Courses"]
+    S4["Section: activities\ndata-section='activities'\nGym, Football, Swimming,\nnFactorial Gold Cert, Google ML Course"]
+    S5["Section: projects\ndata-section='projects'\nCareerLens, FindIt,\nSmart Campus Room Checker, DS Projects"]
+    S6["Section: plans\ndata-section='plans'\nData Science Growth & Internships"]
+    S7["Section: contact\ndata-section='contact'\nClient-side Validated Form & GitHub Link"]
+    S8["Section: privacy\ndata-section='privacy'\nOmitted PII, localStorage & Static Scope"]
+
+    EXT_GH["External HTTPS Link\nhttps://github.com/Sbrld"]
+
+    ROOT --> HDR
+    HDR --> LANG
+    HDR --> MENU
+
+    ROOT --> S1
+    ROOT --> S2
+    ROOT --> S3
+    ROOT --> S4
+    ROOT --> S5
+    ROOT --> S6
+    ROOT --> S7
+    ROOT --> S8
+
+    S7 --> EXT_GH

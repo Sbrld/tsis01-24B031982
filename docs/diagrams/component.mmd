@@ -1,0 +1,36 @@
+flowchart LR
+    subgraph Hosting["InfinityFree HTTPS Hosting (https://24b031982.freedev.app)"]
+        subgraph Htdocs["Static htdocs/ (mirrors src/ 1-to-1, has_auth: false)"]
+            HTML["index.html\n(Semantic HTML5, 8 data-section blocks,\ndata-testid hooks)"]
+            CSS["css/styles.css\n(Editorial palette, responsive layout,\n375px zero-overflow rules)"]
+            APP["js/app.js\n(Language switch, mobile menu,\ncontact validator)"]
+            I18N["js/i18n.js\n(kk, ru, en dictionaries)"]
+            CLOUD["js/icon-cloud.js\n(3D Fibonacci sphere Canvas widget +\nreduced-motion support)"]
+        end
+    end
+
+    subgraph External["External HTTPS Services"]
+        FONTS["Google Fonts HTTPS\n(Inter, JetBrains Mono - OFL-1.1)"]
+        ICONS["Simple Icons CDN HTTPS\n(Tech SVGs - CC0-1.0)"]
+        GH["GitHub Profile HTTPS\n(https://github.com/Sbrld)"]
+    end
+
+    subgraph Browser["Visitor Web Browser (Desktop & 375px Mobile)"]
+        DOM["Rendered DOM & Accessible Landmarks"]
+        CANVAS["2D Canvas / Fallback Skill List"]
+        LS["localStorage\n(portfolio_lang: kk | ru | en)"]
+    end
+
+    HTML -->|loads| CSS
+    HTML -->|loads| APP
+    HTML -->|loads| I18N
+    HTML -->|loads| CLOUD
+    CSS -->|imports over HTTPS| FONTS
+    CLOUD -->|fetches SVGs over HTTPS| ICONS
+
+    HTML -->|renders into| DOM
+    APP -->|reads translations| I18N
+    APP -->|updates lang & copy| DOM
+    APP -->|persists language| LS
+    CLOUD -->|draws 3D icons| CANVAS
+    DOM -->|outbound HTTPS link| GH

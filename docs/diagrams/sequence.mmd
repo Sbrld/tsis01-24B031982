@@ -1,0 +1,40 @@
+sequenceDiagram
+    autonumber
+    actor Visitor
+    participant UI as DOM (index.html)
+    participant App as app.js
+    participant I18n as i18n.js
+    participant Storage as localStorage
+
+    Note over Visitor,Storage: Flow 1: Language Switching (kk / ru / en)
+    Visitor->>UI: Click language button (lang-kk / lang-ru / lang-en)
+    UI->>App: Dispatch click event with target lang
+    App->>I18n: getDictionary(lang)
+    I18n-->>App: Localized strings + page title
+    App->>UI: Set document.documentElement.lang = lang
+    App->>UI: Update document.title and [data-i18n] textContent
+    App->>UI: Update aria-pressed state on language buttons
+    App->>Storage: setItem("portfolio_lang", lang) inside try/catch
+    Storage-->>App: Stored (or graceful no-op if blocked)
+
+    Note over Visitor,UI: Flow 2: Mobile Navigation Toggle (375px viewport)
+    Visitor->>UI: Tap menu button (data-testid="menu")
+    UI->>App: Toggle mobile nav state
+    App->>UI: Update aria-expanded and open/close nav drawer
+    Visitor->>UI: Tap section anchor (e.g. #projects)
+    UI->>App: Handle nav link click
+    App->>UI: Close nav drawer and scroll smoothly to section
+
+    Note over Visitor,I18n: Flow 3: Client-Side Contact Form Validation
+    Visitor->>UI: Enter name, email, message and submit form
+    UI->>App: Intercept submit (preventDefault)
+    App->>App: Validate non-empty name, email pattern, message >= 10 chars
+    alt Validation fails
+        App->>I18n: Get localized validation error keys
+        I18n-->>App: Localized error messages (kk / ru / en)
+        App->>UI: Render inline errors via textContent and focus first invalid field
+    else Validation succeeds
+        App->>I18n: Get localized confirmation strings
+        I18n-->>App: Localized client-side confirmation copy
+        App->>UI: Display local confirmation + copyable draft + GitHub HTTPS link
+    end
