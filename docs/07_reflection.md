@@ -12,7 +12,7 @@ Every requirement and acceptance criterion (`AC-01` through `AC-09`) was verifie
 
 ## Remaining limitations
 
-Three practical limitations remain. First, InfinityFree's free tier injects a one-time `?i=1` JavaScript anti-bot cookie check that passes cleanly in real browsers but blocks raw non-browser HTTP scrapers. Second, because free hosting disallows custom HTTP response headers, Content Security Policy is enforced via `<meta>` tags rather than server headers, and the contact form validates locally without a backend mail relay. Third, external peer testing by an independent third-party user has not yet been formally logged alongside my own multi-device checks.
+Three practical limitations remain. First, InfinityFree's free tier injects a one-time `?i=1` JavaScript anti-bot cookie check that passes cleanly in real browsers but blocks raw non-browser HTTP scrapers. Second, because free hosting disallows custom HTTP response headers, Content Security Policy is enforced via `<meta>` tags rather than server headers, and the contact form validates locally without a backend mail relay. Third, while an external peer reviewed the live site positively and highlighted the Interactive Skill Map, broader cross-browser usability testing across additional mobile devices and assistive technologies remains future work.
 
 ## Next improvement
 
