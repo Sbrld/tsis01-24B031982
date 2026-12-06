@@ -1,0 +1,34 @@
+Now let's execute Stage 2 (Tasks T4–T5: Vibe-coded implementation & 3-language experience).
+First read README.md, AGENTS.md, docs/01_requirements.md, docs/requirements.csv, docs/02_content_privacy.md, and docs/03_design.md, then build the complete static personal website inside src/ (ready to upload directly to InfinityFree htdocs with zero build step).
+
+Architecture & files inside src/:
+- src/index.html — semantic HTML5 (<header>, <nav>, <main>, <section>, <footer>)
+- src/css/styles.css — clean, responsive CSS (desktop >=1024px, tablet, mobile 375px with zero horizontal overflow)
+- src/js/i18n.js — complete, natural, carefully checked translations for Kazakh (kk), Russian (ru), and English (en), covering ALL content, navigation, buttons, page <title>, meta description, skills categories, project details, privacy statement, and contact form validation messages
+- src/js/icon-cloud.js — interactive 3D Tech Icon Cloud on HTML5 <canvas> (inspired by Magic UI Icon Cloud) rendering Aldair's stack (Python, TypeScript, JavaScript, HTML5, CSS3, FastAPI, Django, React, Angular, Tailwind CSS, Vite, pandas, NumPy, scikit-learn, Jupyter, Git, GitHub, Docker, Vitest) using HTTPS Simple Icons SVGs (https://cdn.simpleicons.org/...) with crisp styled badge fallback if an icon fails to load, smooth mouse/touch rotation, and prefers-reduced-motion support
+- src/js/app.js — language switching, localStorage persistence, dynamic <html lang> and <title>, mobile menu drawer, smooth scroll/active nav, and client-side contact form validation
+
+Visual & anti-AI-slop design rules (CRITICAL):
+- Make it look like an authentic, senior-crafted engineer portfolio (inspired by editorial minimalism like Karpathy / Mihail Eric / Linear docs — NOT generic AI slop).
+- NO purple/blue neon gradients, NO generic glowing blobs, NO emoji bullet lists, NO stock-photo clichés, NO fabricated testimonials or fake metrics.
+- Use a crisp, high-contrast light editorial palette (off-white background #FAFAFA, pure white surface cards #FFFFFF, deep ink #111827, muted slate #4B5563, hairline borders #E5E7EB, single disciplined deep-teal accent #0F766E) with Inter + JetBrains Mono from Google Fonts (HTTPS).
+- Keep typography structured with monospace index numbers/tags, generous whitespace, subtle hairline dividers, and tasteful micro-transitions.
+- Alongside the 3D Icon Cloud, display a clean, structured skills breakdown table/grid (Languages, Backend, Frontend, Data / ML, Tools) so every skill is immediately readable and accessible.
+
+Mandatory automated-check rules (verify every single one):
+1. Language buttons always present and clickable: data-testid="lang-kk", data-testid="lang-ru", data-testid="lang-en" (keep them visible in the header on both desktop and 375px mobile).
+2. Mobile menu toggle button marked with data-testid="menu".
+3. Switching language updates <html lang> to "kk", "ru", or "en" and translates 100% of visible UI text and validation errors.
+4. All 8 required sections exist with exact data-section attributes:
+   - data-section="intro" (short introduction, bio, interactive 3D Icon Cloud + structured skills)
+   - data-section="education" (KBTU, Information Systems, Lyceum No. 178)
+   - data-section="subjects" (all 8 completed subjects from docs/02_content_privacy.md)
+   - data-section="activities" (gym, football, swimming, nFactorial Data Science Gold Certificate, Google ML Crash Course in progress)
+   - data-section="projects" (CareerLens, FindIt, Smart Campus Room Checker, Data Science Projects — with exact facts and stacks)
+   - data-section="plans" (Data Science growth, internships, real-world projects)
+   - data-section="contact" (GitHub https://github.com/Sbrld + client-side validated contact form, no phone/home address/grades)
+   - data-section="privacy" (clear short privacy statement in kk, ru, en)
+5. <meta charset="utf-8">, viewport meta tag, meaningful <title>, descriptive alt text on every <img> (if any), zero http:// links/assets, zero console errors, zero horizontal scroll at 375px width.
+6. Remove src/.gitkeep if no longer needed and update LICENSES.md if any extra external asset is used.
+
+After creating the files, run a quick local verification check (HTML markers, data-testid, data-section, UTF-8 Kazakh/Cyrillic characters, zero http:// links).
