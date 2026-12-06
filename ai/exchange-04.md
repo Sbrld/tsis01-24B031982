@@ -57,7 +57,7 @@ Let's execute our final polish & debugging pass on `src/` (and record this sessi
 
 ## Output used
 
-Updated files:
+Committed in `82d45e1` (`82d45e1e409d377c22a442c1c6b945b31a42588d`). Updated files:
 - `src/index.html`
 - `src/css/styles.css`
 - `src/js/i18n.js`
