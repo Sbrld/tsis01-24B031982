@@ -46,7 +46,9 @@ python -m http.server 8000 --directory src
 npx --yes serve src -l 8000
 ```
 
-Then open `http://localhost:8000` in a modern desktop or mobile browser (test mobile responsiveness at `375px` viewport width).
+Then open `http://localhost:8000` in a modern desktop or mobile browser.
+
+- **Responsive & automated check note:** Language buttons (`data-testid="lang-kk"`, `lang-ru`, `lang-en`) are always visible in the header across desktop and mobile. The mobile navigation toggle (`data-testid="menu"`) is displayed at viewports `< 960px` (including `375px` mobile), while viewports `>= 960px` display all eight section navigation links directly in the header bar.
 
 **Deployment:** Upload the contents of `src/` directly into the `htdocs/` directory of the InfinityFree hosting account serving `https://24b031982.freedev.app`.
 
@@ -63,7 +65,7 @@ Then open `http://localhost:8000` in a modern desktop or mobile browser (test mo
 - `docs/diagrams/` — Editable diagram sources (`sitemap.mmd`, `component.mmd`, `sequence.mmd`, `wireframes.md`).
 - `docs/04_testing.md`, `docs/tests.csv`, `docs/05_ai_review.md`, `docs/06_deployment.md`, `docs/07_reflection.md`, `docs/08_checkpoints.md` — Verification, AI review, deployment, reflection, and checkpoint logs (populated in later stages).
 - `docs/evidence/` — Verification screenshots and audit artifacts (populated in later stages).
-- `src/` — Deployable static website source (matches InfinityFree `htdocs/` 1-to-1; implemented in Stage 2).
+- `src/` — Deployable static website source (`index.html`, `css/styles.css`, `js/boot.js`, `js/i18n.js`, `js/icon-cloud.js`, `js/app.js`; matches InfinityFree `htdocs/` 1-to-1).
 - `ai/` — Logged AI collaboration exchanges.
 - `submission/` — Submission helper files.
 

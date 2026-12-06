@@ -1,13 +1,67 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sabyrkhanov Aldair — Information Systems, Fullstack &amp; ML</title>
-  <meta name="description" content="Personal portfolio of Sabyrkhanov Aldair, 3rd-year Information Systems student at KBTU focused on fullstack software engineering and data science / machine learning.">
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'"
+  >
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Sabyrkhanov Aldair | ML &amp; Fullstack Portfolio</title>
+  <meta name="description" content="Personal portfolio of Sabyrkhanov Aldair, 3rd-year Information Systems student at KBTU in Almaty. Building ML models and web products from real data, including CareerLens.">
+  <meta name="color-scheme" content="dark light">
+
+  <!-- Open Graph & Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://24b031982.freedev.app/">
+  <meta property="og:title" content="Sabyrkhanov Aldair | ML &amp; Fullstack Portfolio">
+  <meta property="og:description" content="Building ML models and web products from real data. KBTU Information Systems, Almaty.">
+  <meta property="og:image" content="https://24b031982.freedev.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sabyrkhanov Aldair | ML &amp; Fullstack Portfolio">
+  <meta name="twitter:description" content="Building ML models and web products from real data. KBTU, Almaty.">
+  <meta name="twitter:image" content="https://24b031982.freedev.app/og-image.png">
+  <link rel="canonical" href="https://24b031982.freedev.app/">
+
+  <!-- JSON-LD Person Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sabyrkhanov Aldair",
+    "url": "https://24b031982.freedev.app/",
+    "jobTitle": "Information Systems Student (ML & Fullstack)",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Kazakh-British Technical University (KBTU)"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Almaty",
+      "addressCountry": "KZ"
+    },
+    "sameAs": [
+      "https://github.com/Sbrld"
+    ],
+    "knowsAbout": [
+      "Machine Learning",
+      "Data Science",
+      "Natural Language Processing",
+      "Python",
+      "scikit-learn",
+      "FastAPI",
+      "React",
+      "Docker"
+    ]
+  }
+  </script>
+
+  <script src="js/boot.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=IBM+Plex+Sans:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=IBM+Plex+Sans:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -15,44 +69,70 @@
 
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand" href="#intro" aria-label="Sabyrkhanov Aldair — Home" data-i18n-attr="aria-label:a11y.home">
+      <a class="brand" href="#intro" aria-label="Sabyrkhanov Aldair, Home" data-i18n-attr="aria-label:a11y.home">
         <span class="brand-name" data-i18n="header.brand">Sabyrkhanov Aldair</span>
-        <span class="brand-meta">KBTU · IS</span>
+        <span class="brand-meta" data-i18n="header.brandMeta">KBTU · ML/DS</span>
       </a>
 
       <nav class="desktop-nav" aria-label="Primary navigation" data-i18n-attr="aria-label:a11y.primaryNav">
-        <a href="#intro" data-i18n="nav.intro">Intro</a>
+        <a href="#intro" class="is-active" data-i18n="nav.intro">Overview</a>
+        <a href="#projects" data-i18n="nav.projects">CareerLens</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
         <a href="#education" data-i18n="nav.education">Education</a>
-        <a href="#subjects" data-i18n="nav.subjects">Subjects</a>
-        <a href="#activities" data-i18n="nav.activities">Activities</a>
-        <a href="#projects" data-i18n="nav.projects">Projects</a>
-        <a href="#plans" data-i18n="nav.plans">Plans</a>
+        <a href="#activities" data-i18n="nav.activities">Now</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
-        <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
       </nav>
 
       <div class="header-controls">
+        <button
+          type="button"
+          class="cmd-trigger"
+          id="cmd-open-btn"
+          aria-label="Open command palette"
+          data-i18n-attr="aria-label:cmd.openAria"
+        >
+          <span class="cmd-trigger-text" data-i18n="cmd.trigger">Command</span>
+          <kbd class="cmd-kbd">⌘K</kbd>
+        </button>
+
         <div class="lang-switcher" role="group" aria-label="Language selection" data-i18n-attr="aria-label:a11y.langGroup">
-          <button type="button" class="lang-btn" data-testid="lang-kk" data-lang="kk" aria-pressed="false">KK</button>
+          <button type="button" class="lang-btn" data-testid="lang-kk" data-lang="kk" aria-pressed="false">KZ</button>
           <button type="button" class="lang-btn" data-testid="lang-ru" data-lang="ru" aria-pressed="false">RU</button>
           <button type="button" class="lang-btn is-active" data-testid="lang-en" data-lang="en" aria-pressed="true">EN</button>
         </div>
 
         <button
           type="button"
-          class="menu-btn"
+          class="icon-btn theme-btn"
+          id="theme-toggle"
+          aria-label="Switch to paper light theme"
+          title="Switch to paper light theme"
+          data-i18n-attr="aria-label:theme.switchToLight,title:theme.switchToLight"
+        >
+          <svg class="theme-icon theme-icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="theme-icon theme-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-btn"
           data-testid="menu"
           aria-expanded="false"
           aria-controls="mobile-nav"
           aria-label="Toggle navigation menu"
           data-i18n-attr="aria-label:a11y.toggleMenu"
         >
-          <svg class="menu-icon menu-icon-open" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
+          <svg class="menu-icon menu-icon-open" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
             <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
           </svg>
-          <svg class="menu-icon menu-icon-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <svg class="menu-icon menu-icon-close" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
             <line x1="18" y1="6" x2="6" y2="18"></line>
             <line x1="6" y1="6" x2="18" y2="18"></line>
           </svg>
@@ -62,11 +142,12 @@
 
     <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" data-i18n-attr="aria-label:a11y.mobileNav" hidden>
       <div class="container mobile-nav-list">
-        <a href="#intro" data-i18n="nav.intro">Intro</a>
+        <a href="#intro" class="is-active" data-i18n="nav.intro">Overview</a>
+        <a href="#projects" data-i18n="nav.projects">CareerLens</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
         <a href="#education" data-i18n="nav.education">Education</a>
         <a href="#subjects" data-i18n="nav.subjects">Subjects</a>
-        <a href="#activities" data-i18n="nav.activities">Activities</a>
-        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#activities" data-i18n="nav.activities">Now</a>
         <a href="#plans" data-i18n="nav.plans">Plans</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
         <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
@@ -75,455 +156,688 @@
   </header>
 
   <main id="main">
-    <!-- 01 / INTRO & SKILLS -->
-    <section id="intro" data-section="intro" class="section section-intro">
-      <div class="container">
-        <p class="section-index" data-i18n="intro.index">01 / INTRO</p>
+    <!-- 01 · HERO, ABOUT + CLI TERMINAL, VERIFIED METRICS & INTERACTIVE SKILL MAP -->
+    <section id="intro" data-section="intro" class="section section-hero">
+      <div class="hero-stage">
+        <div class="hero-field-wrap" aria-hidden="true">
+          <svg class="hero-contour-fallback" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice">
+            <g fill="none" stroke="currentColor" stroke-width="1">
+              <ellipse cx="860" cy="280" rx="460" ry="260" opacity="0.22"></ellipse>
+              <ellipse cx="860" cy="280" rx="350" ry="195" opacity="0.28"></ellipse>
+              <ellipse cx="860" cy="280" rx="240" ry="135" opacity="0.35"></ellipse>
+              <ellipse cx="860" cy="280" rx="135" ry="78" opacity="0.45"></ellipse>
+              <ellipse cx="320" cy="460" rx="280" ry="150" opacity="0.18"></ellipse>
+              <ellipse cx="320" cy="460" rx="170" ry="92" opacity="0.24"></ellipse>
+            </g>
+          </svg>
+          <canvas id="gradient-field-canvas"></canvas>
+        </div>
 
-        <div class="intro-grid">
-          <div class="intro-copy">
-            <h1 class="hero-title" data-i18n="intro.name">Sabyrkhanov Aldair</h1>
-            <p class="hero-subtitle" data-i18n="intro.subtitle">Information Systems (3rd year), KBTU — Almaty</p>
-
-            <p class="lead" data-i18n="intro.bioPrimary">
-              I work at the intersection of software development and data — building web applications and machine learning models that answer real-world questions end-to-end, from data collection and cleaning to backend services, APIs, and user interfaces.
-            </p>
-            <p class="body-muted" data-i18n="intro.bioSecondary">
-              Currently looking for internships, a first engineering role, or practical projects in machine learning and fullstack development.
-            </p>
-
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#projects" data-i18n="intro.ctaProjects">View projects</a>
-              <a class="btn btn-secondary" href="https://github.com/Sbrld" target="_blank" rel="noopener noreferrer">
-                <span data-i18n="intro.ctaGithub">GitHub profile</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 17L17 7"></path>
-                  <path d="M7 7h10v10"></path>
-                </svg>
-              </a>
-              <a class="btn btn-ghost" href="#contact" data-i18n="intro.ctaContact">Contact</a>
-            </div>
+        <div class="container hero-inner">
+          <div class="hero-meta-bar">
+            <span class="mono-status">
+              <span class="status-square" aria-hidden="true"></span>
+              <span data-i18n="hero.status">Open to DS, ML, and fullstack internships (Almaty or remote)</span>
+            </span>
+            <span class="mono-label hero-coords" data-i18n="hero.fieldCaption">L(θ) · gradient descent field</span>
           </div>
 
-          <div class="cloud-card" aria-label="Interactive 3D technology icon cloud" data-i18n-attr="aria-label:intro.cloudAria">
-            <div class="cloud-header">
-              <span class="mono-label" data-i18n="intro.cloudTitle">TECH STACK SPHERE</span>
-              <button
-                type="button"
-                class="cloud-toggle"
-                id="cloud-motion-toggle"
-                aria-pressed="false"
-                data-i18n="intro.cloudPause"
-              >Pause</button>
+          <h1 class="hero-display" id="hero-name" data-i18n="hero.name">Sabyrkhanov Aldair</h1>
+          <p class="hero-lead-line" data-i18n="hero.tagline">Building ML models and web products from real data.</p>
+          <p class="hero-sub" data-i18n="hero.sub">Information Systems (3rd year), KBTU · Almaty</p>
+
+          <p class="hero-angle" data-i18n="hero.angle">
+            I take projects from data collection and cleaning through model evaluation, backend APIs, and clean user interfaces.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#careerlens" data-i18n="hero.ctaCareerLens">See CareerLens</a>
+            <a class="btn btn-secondary" href="https://github.com/Sbrld" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="hero.ctaGithub">GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="btn btn-ghost" href="#contact" data-i18n="hero.ctaContact">Contact</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Overview & Interactive CLI Mini-Terminal (Balanced 2-column Bento row) -->
+      <div class="container inner-band reveal">
+        <div class="bento-two overview-grid">
+          <article class="bento-card about-card">
+            <div class="card-top-meta">
+              <span class="section-num">01</span>
+              <span class="mono-label" data-i18n="about.heading">About</span>
             </div>
-            <div class="cloud-stage">
+            <h2 class="card-heading-lg" data-i18n="about.title">Software engineering meets applied data work</h2>
+            <p class="body-copy" data-i18n="about.p1">
+              I work at the intersection of software development and data. I like practical problems with measurable answers, such as estimating IT salaries on Kazakhstan's job market and identifying which technical skills matter most.
+            </p>
+            <p class="body-copy body-copy-secondary" data-i18n="about.p2">
+              Right now I am focused on machine learning evaluation, NLP, and fullstack engineering. I am looking for an internship, a first engineering role, or applied ML projects with a team that cares about reliable data work.
+            </p>
+          </article>
+
+          <!-- Compact Interactive CLI Mini-Terminal -->
+          <div class="bento-card terminal-card" aria-labelledby="terminal-heading">
+            <div class="terminal-bar">
+              <div class="terminal-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="mono-label" id="terminal-heading" data-i18n="cli.title">aldair@kbtu:~ (interactive)</span>
+            </div>
+
+            <div class="terminal-chips" role="group" aria-label="Quick terminal commands" data-i18n-attr="aria-label:cli.chipsAria">
+              <button type="button" class="cli-chip" data-cli-cmd="whoami">whoami</button>
+              <button type="button" class="cli-chip" data-cli-cmd="stack">stack</button>
+              <button type="button" class="cli-chip" data-cli-cmd="projects">projects</button>
+              <button type="button" class="cli-chip" data-cli-cmd="plans">plans</button>
+              <button type="button" class="cli-chip" data-cli-cmd="help">help</button>
+              <button type="button" class="cli-chip" data-cli-cmd="clear">clear</button>
+            </div>
+
+            <div class="terminal-output" id="cli-output" role="log" aria-live="polite"></div>
+
+            <form class="terminal-input-row" id="cli-form">
+              <label for="cli-input" class="sr-only" data-i18n="cli.inputLabel">Enter terminal command</label>
+              <span class="cli-prompt" aria-hidden="true">$</span>
+              <input
+                id="cli-input"
+                type="text"
+                autocomplete="off"
+                spellcheck="false"
+                maxlength="40"
+                data-i18n-attr="aria-label:cli.inputLabel"
+              >
+              <button type="submit" class="cli-run-btn" data-i18n="cli.run">Run</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Verified CareerLens Metrics Row -->
+      <div class="container inner-band reveal" aria-label="CareerLens verified scope metrics" data-i18n-attr="aria-label:metrics.aria">
+        <dl class="metrics-row">
+          <div class="metric-cell bento-card">
+            <dt class="mono-label" data-i18n="metrics.m1Label">Real KZ IT vacancies</dt>
+            <dd class="metric-value" data-count-target="1176">1,176</dd>
+          </div>
+          <div class="metric-cell bento-card">
+            <dt class="mono-label" data-i18n="metrics.m2Label">Models compared (5-fold CV)</dt>
+            <dd class="metric-value" data-count-target="5">5</dd>
+          </div>
+          <div class="metric-cell bento-card">
+            <dt class="mono-label" data-i18n="metrics.m3Label">Disclosed salary share</dt>
+            <dd class="metric-value" data-count-target="31" data-count-prefix="~" data-count-suffix="%">~31%</dd>
+          </div>
+        </dl>
+      </div>
+
+      <!-- Interactive Skill Map -->
+      <div class="container inner-band reveal" id="skills">
+        <div class="section-header-block">
+          <div class="section-eyebrow">
+            <span class="section-num">02</span>
+            <span class="mono-label" data-i18n="skills.eyebrow">Technical Stack</span>
+          </div>
+          <h2 class="section-title" data-i18n="skills.heading">Interactive Skill Map</h2>
+          <p class="section-deck" data-i18n="skills.deck">
+            Skills grouped by domain and linked to project usage. Hover or tap a point to see where it was used, or select a group to highlight matching projects below.
+          </p>
+        </div>
+
+        <div class="embedding-layout">
+          <figure class="bento-card embedding-stage" aria-labelledby="embedding-caption">
+            <div class="embedding-bar">
+              <figcaption class="mono-label" id="embedding-caption" data-i18n="skills.canvasCaption">Grouped by domain and project usage · drag to pan</figcaption>
+              <button type="button" class="text-btn mono-label" id="embedding-reset-btn" data-i18n="skills.resetView">Reset view</button>
+            </div>
+            <div class="embedding-canvas-wrap">
               <canvas
-                id="tech-icon-cloud"
-                width="320"
-                height="320"
+                id="embedding-canvas"
                 role="img"
-                aria-label="3D interactive sphere of technology icons: Python, TypeScript, JavaScript, HTML5, CSS3, FastAPI, Django, React, Angular, Tailwind CSS, Vite, pandas, NumPy, scikit-learn, Jupyter, Git, GitHub, Docker, Vitest"
-                data-i18n-attr="aria-label:intro.cloudCanvasAria"
+                aria-label="Interactive skill map grouped into ML & Data, Applied ML / NLP, Backend & Ops, and Frontend"
+                data-i18n-attr="aria-label:skills.canvasAria"
               ></canvas>
+              <div id="embedding-tooltip" class="embedding-tooltip" role="status" aria-live="polite" hidden></div>
             </div>
-            <div class="cloud-footer">
-              <span class="cloud-active-tech" id="cloud-active-tech" data-i18n="intro.cloudHint">Move cursor or drag to rotate</span>
+          </figure>
+
+          <div class="bento-card embedding-sidebar">
+            <p class="mono-label sidebar-title" data-i18n="skills.clustersLabel">Domain groups</p>
+            <div class="cluster-controls" role="group" aria-label="Skill group filter" data-i18n-attr="aria-label:skills.clusterGroupAria">
+              <button type="button" class="cluster-btn is-active" data-cluster="all" aria-pressed="true">
+                <span class="cluster-swatch swatch-all" aria-hidden="true"></span>
+                <span data-i18n="skills.clusterAll">All domains</span>
+              </button>
+              <button type="button" class="cluster-btn" data-cluster="ml" aria-pressed="false">
+                <span class="cluster-swatch swatch-ml" aria-hidden="true"></span>
+                <span data-i18n="skills.clusterMl">ML &amp; Data</span>
+              </button>
+              <button type="button" class="cluster-btn" data-cluster="ai" aria-pressed="false">
+                <span class="cluster-swatch swatch-ai" aria-hidden="true"></span>
+                <span data-i18n="skills.clusterAi">Applied ML / NLP</span>
+              </button>
+              <button type="button" class="cluster-btn" data-cluster="backend" aria-pressed="false">
+                <span class="cluster-swatch swatch-backend" aria-hidden="true"></span>
+                <span data-i18n="skills.clusterBackend">Backend &amp; Ops</span>
+              </button>
+              <button type="button" class="cluster-btn" data-cluster="frontend" aria-pressed="false">
+                <span class="cluster-swatch swatch-frontend" aria-hidden="true"></span>
+                <span data-i18n="skills.clusterFrontend">Frontend</span>
+              </button>
             </div>
+            <p id="embedding-selection-note" class="embedding-note" aria-live="polite" data-i18n="skills.selectionHint">
+              All projects are shown at full visibility. Pick a group to highlight matching projects.
+            </p>
           </div>
         </div>
 
-        <div class="skills-block">
-          <div class="subsection-head">
-            <h2 class="subsection-title" data-i18n="intro.skillsHeading">Technical Skills</h2>
-            <p class="subsection-note" data-i18n="intro.skillsNote">Full structured breakdown corresponding to the interactive sphere above.</p>
+        <!-- 2x2 Bento Skills Breakdown (accessible fallback) -->
+        <div class="bento-two skills-bento-grid" role="region" aria-label="Structured skills list" data-i18n-attr="aria-label:skills.plainAria">
+          <article class="bento-card skill-summary-card">
+            <h3 class="card-title mono-card-head" data-i18n="skills.clusterMl">ML &amp; Data</h3>
+            <p class="body-copy" data-i18n="skills.mlList">Python, pandas, NumPy, scikit-learn, Jupyter, cross-validation, feature engineering, NLP, hypothesis testing</p>
+          </article>
+          <article class="bento-card skill-summary-card">
+            <h3 class="card-title mono-card-head" data-i18n="skills.clusterAi">Applied ML / NLP</h3>
+            <p class="body-copy" data-i18n="skills.aiList">NLP skill extraction in CareerLens, Python / scikit-learn / FastAPI ML pipelines, Google Machine Learning Crash Course (in progress)</p>
+          </article>
+          <article class="bento-card skill-summary-card">
+            <h3 class="card-title mono-card-head" data-i18n="skills.clusterBackend">Backend &amp; Ops</h3>
+            <p class="body-copy" data-i18n="skills.backendList">FastAPI, Django / DRF, REST APIs, JWT, Docker, Git</p>
+          </article>
+          <article class="bento-card skill-summary-card">
+            <h3 class="card-title mono-card-head" data-i18n="skills.clusterFrontend">Frontend</h3>
+            <p class="body-copy" data-i18n="skills.frontendList">TypeScript, JavaScript, HTML/CSS, React, Angular, Tailwind CSS, Vite, Vitest</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · FEATURED CASE STUDY (CAREERLENS + INTERACTIVE ML PIPELINE SVG) & OTHER PROJECTS -->
+    <section id="projects" data-section="projects" class="section section-projects">
+      <div class="reading-progress-track" aria-hidden="true">
+        <div class="reading-progress-bar" id="case-progress-bar"></div>
+      </div>
+
+      <div class="container">
+        <article id="careerlens" class="bento-card model-card reveal" data-project-clusters="ml ai backend frontend">
+          <header class="model-card-header">
+            <div class="section-header-block no-mb">
+              <div class="section-eyebrow">
+                <span class="section-num">03</span>
+                <span class="mono-label accent-text" data-i18n="careerlens.kicker">Featured Case Study</span>
+              </div>
+              <h2 class="section-title" data-i18n="careerlens.title">CareerLens: Kazakhstan IT Career Analytics</h2>
+              <p class="section-deck" data-i18n="careerlens.subtitle">
+                Salary prediction, NLP skill extraction, and career reports built on real job postings from Kazakhstan.
+              </p>
+            </div>
+
+            <div class="model-card-links">
+              <a class="btn btn-primary" href="https://github.com/Sbrld/CareerLens" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="careerlens.repoCta">GitHub repository</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </header>
+
+          <!-- Interactive CareerLens ML Pipeline SVG Diagram -->
+          <div class="pipeline-box" aria-labelledby="pipeline-heading">
+            <div class="pipeline-head">
+              <h3 class="mono-label" id="pipeline-heading" data-i18n="pipeline.heading">Interactive ML Pipeline</h3>
+              <span class="mono-label pipeline-hint" data-i18n="pipeline.hint">Click or hover a stage to inspect</span>
+            </div>
+
+            <div class="pipeline-flow" role="group" aria-label="CareerLens ML pipeline stages" data-i18n-attr="aria-label:pipeline.groupAria">
+              <button type="button" class="pipeline-node is-active" data-stage="0" aria-pressed="true">
+                <span class="pipeline-step mono-label">01</span>
+                <span class="pipeline-node-title" data-i18n="pipeline.s0Title">1,176 KZ IT Vacancies</span>
+                <span class="pipeline-node-sub mono-label" data-i18n="pipeline.s0Sub">Raw collection</span>
+              </button>
+
+              <svg class="pipeline-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="4" y1="12" x2="19" y2="12"></line>
+                <polyline points="14 7 19 12 14 17"></polyline>
+              </svg>
+
+              <button type="button" class="pipeline-node" data-stage="1" aria-pressed="false">
+                <span class="pipeline-step mono-label">02</span>
+                <span class="pipeline-node-title" data-i18n="pipeline.s1Title">Cleaning &amp; ~31% Salary Filter</span>
+                <span class="pipeline-node-sub mono-label" data-i18n="pipeline.s1Sub">No synthetic rows</span>
+              </button>
+
+              <svg class="pipeline-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="4" y1="12" x2="19" y2="12"></line>
+                <polyline points="14 7 19 12 14 17"></polyline>
+              </svg>
+
+              <button type="button" class="pipeline-node" data-stage="2" aria-pressed="false">
+                <span class="pipeline-step mono-label">03</span>
+                <span class="pipeline-node-title" data-i18n="pipeline.s2Title">NLP Skill Extraction</span>
+                <span class="pipeline-node-sub mono-label" data-i18n="pipeline.s2Sub">Tech feature matrix</span>
+              </button>
+
+              <svg class="pipeline-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="4" y1="12" x2="19" y2="12"></line>
+                <polyline points="14 7 19 12 14 17"></polyline>
+              </svg>
+
+              <button type="button" class="pipeline-node" data-stage="3" aria-pressed="false">
+                <span class="pipeline-step mono-label">04</span>
+                <span class="pipeline-node-title" data-i18n="pipeline.s3Title">5-Fold CV (5 Models)</span>
+                <span class="pipeline-node-sub mono-label" data-i18n="pipeline.s3Sub">Baseline · Ridge · RF · ET · GBDT</span>
+              </button>
+
+              <svg class="pipeline-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="4" y1="12" x2="19" y2="12"></line>
+                <polyline points="14 7 19 12 14 17"></polyline>
+              </svg>
+
+              <button type="button" class="pipeline-node" data-stage="4" aria-pressed="false">
+                <span class="pipeline-step mono-label">05</span>
+                <span class="pipeline-node-title" data-i18n="pipeline.s4Title">FastAPI + React Report</span>
+                <span class="pipeline-node-sub mono-label" data-i18n="pipeline.s4Sub">Dockerized product</span>
+              </button>
+            </div>
+
+            <div class="pipeline-detail" id="pipeline-detail" aria-live="polite">
+              <span class="mono-label accent-text" id="pipeline-detail-label">01 · 1,176 KZ IT Vacancies</span>
+              <p class="body-copy" id="pipeline-detail-text"></p>
+            </div>
           </div>
 
-          <div class="skills-table" role="region" aria-label="Categorized technical skills" data-i18n-attr="aria-label:intro.skillsAria">
-            <div class="skills-row">
-              <div class="skills-cat" data-i18n="skills.languages">Languages</div>
-              <ul class="tag-list">
-                <li>Python</li>
-                <li>TypeScript</li>
-                <li>JavaScript</li>
-                <li>HTML/CSS</li>
-              </ul>
+          <!-- Balanced 2-column Case Study Breakdown -->
+          <div class="bento-two report-grid">
+            <div class="report-tile">
+              <h3 class="mono-label report-key" data-i18n="careerlens.qKey">01 · Question</h3>
+              <p class="body-copy" data-i18n="careerlens.qVal">
+                What is a realistic market salary for an IT specialist in Kazakhstan, and which missing skills matter most?
+              </p>
             </div>
-            <div class="skills-row">
-              <div class="skills-cat" data-i18n="skills.backend">Backend</div>
-              <ul class="tag-list">
-                <li>FastAPI</li>
-                <li>Django</li>
-                <li>DRF</li>
-                <li>REST API</li>
-                <li>JWT</li>
-              </ul>
+            <div class="report-tile">
+              <h3 class="mono-label report-key" data-i18n="careerlens.dataKey">02 · Data</h3>
+              <p class="body-copy" data-i18n="careerlens.dataVal">
+                1,176 real Kazakhstan IT job postings, with ~31% disclosing a salary. Technology features were extracted from vacancy text using NLP, with no synthetic salary rows.
+              </p>
             </div>
-            <div class="skills-row">
-              <div class="skills-cat" data-i18n="skills.frontend">Frontend</div>
-              <ul class="tag-list">
-                <li>React</li>
-                <li>Angular</li>
-                <li>Tailwind CSS</li>
-                <li>Vite</li>
-              </ul>
+            <div class="report-tile">
+              <h3 class="mono-label report-key" data-i18n="careerlens.approachKey">03 · Approach</h3>
+              <p class="body-copy" data-i18n="careerlens.approachVal">
+                Compared 5 models via 5-fold cross-validation: baseline, Ridge, Random Forest, Extra Trees, and Gradient Boosting, combined with NLP skill extraction from vacancy descriptions.
+              </p>
             </div>
-            <div class="skills-row">
-              <div class="skills-cat" data-i18n="skills.dataml">Data / ML</div>
-              <ul class="tag-list">
-                <li>pandas</li>
-                <li>NumPy</li>
-                <li>scikit-learn</li>
-                <li>Jupyter</li>
-                <li>NLP</li>
-                <li data-i18n="skills.cv">cross-validation</li>
-              </ul>
+            <div class="report-tile">
+              <h3 class="mono-label report-key" data-i18n="careerlens.productKey">04 · Product</h3>
+              <p class="body-copy" data-i18n="careerlens.productVal">
+                End-to-end web app generating salary predictions and career reports, packaged with a FastAPI backend, a React frontend, and Docker.
+              </p>
             </div>
-            <div class="skills-row">
-              <div class="skills-cat" data-i18n="skills.tools">Tools</div>
-              <ul class="tag-list">
-                <li>Git / GitHub</li>
-                <li>Docker</li>
-                <li>Vitest</li>
-              </ul>
+            <div class="report-tile">
+              <h3 class="mono-label report-key" data-i18n="careerlens.resultsKey">05 · Results</h3>
+              <p class="body-copy" data-i18n="careerlens.resultsVal">
+                5 models (Baseline, Ridge, Random Forest, Extra Trees, Gradient Boosting) evaluated consistently via 5-fold cross-validation on 1,176 real vacancies.
+              </p>
             </div>
+            <div class="report-tile report-tile-caution">
+              <h3 class="mono-label report-key accent-text" data-i18n="careerlens.limitsKey">06 · Limitations</h3>
+              <p class="body-copy" data-i18n="careerlens.limitsVal">
+                Only ~31% of vacancies disclose a salary, introducing selection bias. Estimated effects reflect observed market associations rather than causal proof.
+              </p>
+            </div>
+          </div>
+
+          <div class="model-card-stack-bar">
+            <span class="mono-label" data-i18n="careerlens.stackKey">07 · Stack</span>
+            <ul class="stack-inline" aria-label="CareerLens stack">
+              <li>Python</li>
+              <li>pandas</li>
+              <li>scikit-learn</li>
+              <li>NLP</li>
+              <li>FastAPI</li>
+              <li>React</li>
+              <li>Docker</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Other Projects (Balanced 3-column Bento Grid) -->
+        <div class="other-projects reveal">
+          <div class="other-projects-head">
+            <h3 class="sub-heading" data-i18n="otherProjects.heading">Other Projects</h3>
+            <p class="mono-label" id="projects-highlight-status" aria-live="polite" data-i18n="otherProjects.allVisible">Showing all 4 projects</p>
+          </div>
+
+          <div class="bento-three">
+            <article class="bento-card project-card" data-project-clusters="ml">
+              <div class="card-top-meta">
+                <span class="mono-label accent-text">02</span>
+                <a class="repo-link mono-label" href="https://github.com/Sbrld/DataScienceProjects" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub</span> <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+              <h4 class="card-title" data-i18n="otherProjects.p1Title">Data Science Projects</h4>
+              <p class="body-copy" data-i18n="otherProjects.p1Desc">
+                Experiments on real datasets covering credit scoring, statistical analysis and hypothesis testing (t-tests), and EDA.
+              </p>
+              <p class="project-stack mono-label">Python · Jupyter · pandas · scikit-learn</p>
+            </article>
+
+            <article class="bento-card project-card" data-project-clusters="backend frontend">
+              <div class="card-top-meta">
+                <span class="mono-label accent-text">03</span>
+                <a class="repo-link mono-label" href="https://github.com/Sbrld/WebDevProject" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub</span> <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+              <h4 class="card-title">FindIt</h4>
+              <p class="body-copy" data-i18n="otherProjects.p2Desc">
+                Team fullstack lost-and-found web app with photo posts, search and filters, claim workflow, owner approval and return status, and JWT auth.
+              </p>
+              <p class="project-stack mono-label">Angular · Django · DRF · JWT</p>
+            </article>
+
+            <article class="bento-card project-card" data-project-clusters="frontend">
+              <div class="card-top-meta">
+                <span class="mono-label accent-text">04</span>
+                <a class="repo-link mono-label" href="https://github.com/Sbrld/smart-campus-room-checker" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub</span> <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+              <h4 class="card-title">Smart Campus Room Checker</h4>
+              <p class="body-copy" data-i18n="otherProjects.p3Desc">
+                Campus room availability and booking validator filtering by capacity and equipment, blocking past bookings, overlaps, and slots over 120 minutes, backed by unit tests.
+              </p>
+              <p class="project-stack mono-label">React · TypeScript · Vite · Tailwind · Vitest</p>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 02 / EDUCATION -->
-    <section id="education" data-section="education" class="section">
+    <!-- 04 · EDUCATION (Full-width header + Balanced 2-column Bento row) -->
+    <section id="education" data-section="education" class="section reveal">
       <div class="container">
-        <p class="section-index" data-i18n="education.index">02 / EDUCATION</p>
-        <h2 class="section-title" data-i18n="education.title">Education</h2>
+        <div class="section-header-block">
+          <div class="section-eyebrow">
+            <span class="section-num">04</span>
+            <span class="mono-label" data-i18n="education.eyebrow">Academic Background</span>
+          </div>
+          <h2 class="section-title" data-i18n="education.title">Education</h2>
+        </div>
 
-        <div class="cards-grid two-col">
-          <article class="card">
-            <div class="card-meta-row">
-              <span class="mono-badge" data-i18n="education.kbtuBadge">University · 3rd Year</span>
-              <span class="mono-muted" data-i18n="education.kbtuCity">Almaty</span>
+        <div class="bento-two">
+          <article class="bento-card">
+            <div class="card-top-meta">
+              <span class="mono-label accent-text" data-i18n="education.kbtuBadge">University · 3rd Year</span>
+              <span class="mono-label" data-i18n="education.kbtuLocation">Almaty</span>
             </div>
             <h3 class="card-title" data-i18n="education.kbtuName">Kazakh-British Technical University (KBTU)</h3>
-            <p class="card-subtitle" data-i18n="education.kbtuMajor">Major: Information Systems</p>
-            <p class="card-body" data-i18n="education.kbtuDesc">
-              Undergraduate studies focused on software engineering fundamentals, database systems, computer networks, algorithms, and fullstack web development.
-            </p>
+            <p class="body-copy" data-i18n="education.kbtuDegree">KBTU · Information Systems (3rd year)</p>
           </article>
 
-          <article class="card">
-            <div class="card-meta-row">
-              <span class="mono-badge" data-i18n="education.schoolBadge">High School</span>
-              <span class="mono-muted" data-i18n="education.schoolCity">Almaty</span>
+          <article class="bento-card">
+            <div class="card-top-meta">
+              <span class="mono-label" data-i18n="education.schoolLabel">High School</span>
+              <span class="mono-label" data-i18n="education.kbtuLocation">Almaty</span>
             </div>
             <h3 class="card-title" data-i18n="education.schoolName">Lyceum No. 178, Almaty</h3>
-            <p class="card-subtitle" data-i18n="education.schoolSub">Previous Secondary Education</p>
-            <p class="card-body" data-i18n="education.schoolDesc">
-              Completed high school education prior to enrolling in the Information Systems program at KBTU.
-            </p>
+            <p class="body-copy" data-i18n="education.schoolDesc">Previous high school before KBTU.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 03 / COMPLETED SUBJECTS -->
-    <section id="subjects" data-section="subjects" class="section">
+    <!-- 05 · COMPLETED SUBJECTS (Full-width header + Tight 2-column numbered grid 01..08) -->
+    <section id="subjects" data-section="subjects" class="section reveal">
       <div class="container">
-        <p class="section-index" data-i18n="subjects.index">03 / SUBJECTS</p>
         <div class="section-header-row">
-          <h2 class="section-title" data-i18n="subjects.title">Completed University Subjects</h2>
-          <span class="mono-muted" data-i18n="subjects.count">8 courses</span>
+          <div class="section-header-block no-mb">
+            <div class="section-eyebrow">
+              <span class="section-num">05</span>
+              <span class="mono-label" data-i18n="subjects.count">8 KBTU courses</span>
+            </div>
+            <h2 class="section-title" data-i18n="subjects.title">Completed Subjects</h2>
+          </div>
         </div>
 
         <ol class="subjects-grid">
-          <li class="subject-item">
-            <span class="subject-num">01</span>
-            <div class="subject-body">
-              <h3 class="subject-title" data-i18n="subjects.s1Title">Algorithms and Data Structures</h3>
-              <p class="subject-detail" data-i18n="subjects.s1Detail">C++ — core data structures, algorithmic problem solving, and complexity analysis.</p>
+          <li class="bento-card subject-tile">
+            <span class="mono-num">01</span>
+            <div>
+              <h3 class="card-title" data-i18n="subjects.s1Title">Algorithms and Data Structures</h3>
+              <p class="body-copy-sm" data-i18n="subjects.s1Detail">C++</p>
             </div>
           </li>
-          <li class="subject-item">
-            <span class="subject-num">02</span>
-            <div class="subject-body">
-              <h3 class="subject-title" data-i18n="subjects.s2Title">Object-Oriented Programming</h3>
-              <p class="subject-detail" data-i18n="subjects.s2Detail">Java — class design, encapsulation, inheritance, polymorphism, and modular architecture.</p>
+          <li class="bento-card subject-tile">
+            <span class="mono-num">02</span>
+            <div>
+              <h3 class="card-title" data-i18n="subjects.s2Title">Object-Oriented Programming</h3>
+              <p class="body-copy-sm" data-i18n="subjects.s2Detail">Java</p>
             </div>
           </li>
-          <li class="subject-item">
-            <span class="subject-num">03</span>
-            <div class="subject-body">
-              <h3 class="subject-title" data-i18n="subjects.s3Title">Computer Architecture</h3>
-              <p class="subject-detail" data-i18n="subjects.s3Detail">Hardware organization, instruction execution, memory hierarchy, and low-level system concepts.</p>
+          <li class="bento-card subject-tile">
+            <span class="mono-num">03</span>
+            <div>
+              <h3 class="card-title" data-i18n="subjects.s3Title">Computer Architecture</h3>
+              <p class="body-copy-sm" data-i18n="subjects.s3Detail">Hardware organization and memory hierarchy</p>
             </div>
           </li>
-          <li class="subject-item">
-            <span class="subject-num">04</span>
-            <div class="subject-body">
-              <h3 class="subject-title" data-i18n="subjects.s4Title">Computer Networks</h3>
-              <p class="subject-detail" data-i18n="subjects.s4Detail">Network layers, TCP/IP fundamentals, routing concepts, and client-server communication.</p>
+          <li class="bento-card subject-tile">
+            <span class="mono-num">04</span>
+            <div>
+              <h3 class="card-title" data-i18n="subjects.s4Title">Computer Networks</h3>
+              <p class="body-copy-sm" data-i18n="subjects.s4Detail">TCP/IP, routing, and network protocols</p>
             </div>
           </li>
-          <li class="subject-item">
-            <span class="subject-num">05</span>
-            <div class="subject-body">
-              <h3 class="subject-title" data-i18n="subjects.s5Title">Database Systems</h3>
-              <p class="subject-detail" data-i18n="subjects.s5Detail">PostgreSQL — relational modeling, normalization, SQL querying, and schema design.</p>
+          <li class="bento-card subject-tile">
+            <span class="mono-num">05</span>
+            <div>
+              <h3 class="card-title" data-i18n="subjects.s5Title">Database Systems</h3>
+              <p class="body-copy-sm" data-i18n="subjects.s5Detail">PostgreSQL, relational design, and SQL</p>
             </div>
           </li>
-          <li class="subject-item">
-            <span class="subject-num">06</span>
-            <div class="subject-body">
-              <h3 class="subject-title" data-i18n="subjects.s6Title">Web Development</h3>
-              <p class="subject-detail" data-i18n="subjects.s6Detail">Angular, React, Django, and Django REST Framework — end-to-end client and API development.</p>
+          <li class="bento-card subject-tile">
+            <span class="mono-num">06</span>
+            <div>
+              <h3 class="card-title" data-i18n="subjects.s6Title">Web Development</h3>
+              <p class="body-copy-sm" data-i18n="subjects.s6Detail">Angular, React, Django, Django REST Framework</p>
             </div>
           </li>
-          <li class="subject-item">
-            <span class="subject-num">07</span>
-            <div class="subject-body">
-              <h3 class="subject-title" data-i18n="subjects.s7Title">Software Engineering</h3>
-              <p class="subject-detail" data-i18n="subjects.s7Detail">Requirements engineering, architecture, documentation, testing, and structured delivery.</p>
+          <li class="bento-card subject-tile">
+            <span class="mono-num">07</span>
+            <div>
+              <h3 class="card-title" data-i18n="subjects.s7Title">Software Engineering</h3>
+              <p class="body-copy-sm" data-i18n="subjects.s7Detail">Requirements, architecture, testing, and delivery</p>
             </div>
           </li>
-          <li class="subject-item">
-            <span class="subject-num">08</span>
-            <div class="subject-body">
-              <h3 class="subject-title" data-i18n="subjects.s8Title">Cybersecurity Fundamentals</h3>
-              <p class="subject-detail" data-i18n="subjects.s8Detail">Foundational security principles with basic hands-on familiarity in Metasploit, Wireshark, and Sguil.</p>
+          <li class="bento-card subject-tile">
+            <span class="mono-num">08</span>
+            <div>
+              <h3 class="card-title" data-i18n="subjects.s8Title">Cybersecurity Fundamentals</h3>
+              <p class="body-copy-sm" data-i18n="subjects.s8Detail">Basic familiarity with Metasploit, Wireshark, and Sguil</p>
             </div>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- 04 / ACTIVITIES & ACHIEVEMENTS -->
-    <section id="activities" data-section="activities" class="section">
+    <!-- 06 · ACTIVITIES & NOW (Full-width header + Balanced 2x2 Bento grid) -->
+    <section id="activities" data-section="activities" class="section reveal">
       <div class="container">
-        <p class="section-index" data-i18n="activities.index">04 / ACTIVITIES</p>
-        <h2 class="section-title" data-i18n="activities.title">Achievements, Learning &amp; Hobbies</h2>
+        <div class="section-header-block">
+          <div class="section-eyebrow">
+            <span class="section-num">06</span>
+            <span class="mono-label" data-i18n="activities.eyebrow">Learning &amp; Extracurriculars</span>
+          </div>
+          <h2 class="section-title" data-i18n="activities.title">Activities &amp; Now</h2>
+        </div>
 
-        <div class="cards-grid two-col">
-          <article class="card">
-            <h3 class="card-kicker" data-i18n="activities.learningHeading">Courses &amp; Certificates</h3>
-            <ul class="clean-list">
-              <li class="clean-list-item">
-                <div class="list-item-head">
-                  <strong data-i18n="activities.nfactorialTitle">nFactorial Data Science</strong>
-                  <span class="status-pill status-done" data-i18n="activities.nfactorialBadge">Gold Certificate</span>
-                </div>
-                <p class="card-body" data-i18n="activities.nfactorialDesc">
-                  Completed intensive Data Science training covering Python data analysis, modeling, and practical ML workflows, earning a Gold Certificate.
-                </p>
-              </li>
-              <li class="clean-list-item">
-                <div class="list-item-head">
-                  <strong data-i18n="activities.googleTitle">Google Machine Learning Crash Course</strong>
-                  <span class="status-pill status-progress" data-i18n="activities.googleBadge">In progress</span>
-                </div>
-                <p class="card-body" data-i18n="activities.googleDesc">
-                  Independent self-study in free time alongside additional online technical courses to strengthen machine learning intuition and fundamentals.
-                </p>
-              </li>
-            </ul>
+        <div class="bento-two">
+          <article class="bento-card now-card">
+            <div class="card-top-meta">
+              <span class="mono-label accent-text" data-i18n="activities.nowHeading">Now</span>
+              <span class="mono-label" data-i18n="activities.nowDate">December 2026</span>
+            </div>
+            <h3 class="card-title" data-i18n="activities.nowTitle">Current Focus</h3>
+            <p class="body-copy" data-i18n="activities.nowBody">
+              Working through Google Machine Learning Crash Course, improving CareerLens evaluation and NLP feature extraction, and applying for ML and fullstack internships.
+            </p>
           </article>
 
-          <article class="card">
-            <h3 class="card-kicker" data-i18n="activities.hobbiesHeading">Sports &amp; Extracurriculars</h3>
-            <ul class="clean-list">
-              <li class="clean-list-item">
-                <strong data-i18n="activities.gymTitle">Gym &amp; Strength Training</strong>
-                <p class="card-body" data-i18n="activities.gymDesc">
-                  Consistent strength training for discipline, focus, and physical endurance.
-                </p>
-              </li>
-              <li class="clean-list-item">
-                <strong data-i18n="activities.footballTitle">Football with Friends</strong>
-                <p class="card-body" data-i18n="activities.footballDesc">
-                  Regular team matches with friends that reinforce communication and teamwork.
-                </p>
-              </li>
-              <li class="clean-list-item">
-                <strong data-i18n="activities.swimmingTitle">Swimming</strong>
-                <p class="card-body" data-i18n="activities.swimmingDesc">
-                  Cardio and recovery routine that keeps long study and coding blocks sustainable.
-                </p>
-              </li>
-            </ul>
+          <article class="bento-card">
+            <div class="card-top-meta">
+              <span class="mono-label accent-text" data-i18n="activities.nfactorialBadge">Gold Certificate</span>
+              <span class="mono-label" data-i18n="activities.certLabel">Completed</span>
+            </div>
+            <h3 class="card-title" data-i18n="activities.nfactorialTitle">nFactorial Data Science</h3>
+            <p class="body-copy" data-i18n="activities.nfactorialDesc">
+              Completed the nFactorial Data Science course with a Gold Certificate.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <div class="card-top-meta">
+              <span class="mono-label" data-i18n="activities.googleBadge">In progress</span>
+              <span class="mono-label" data-i18n="activities.courseLabel">Self-study</span>
+            </div>
+            <h3 class="card-title" data-i18n="activities.googleTitle">Google Machine Learning Crash Course</h3>
+            <p class="body-copy" data-i18n="activities.googleDesc">
+              Taking online ML courses in free time alongside university studies.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <div class="card-top-meta">
+              <span class="mono-label" data-i18n="activities.sportsMeta">Offline</span>
+              <span class="mono-label">03</span>
+            </div>
+            <h3 class="card-title" data-i18n="activities.sportsTitle">Sports &amp; Hobbies</h3>
+            <p class="body-copy" data-i18n="activities.sportsDesc">
+              Gym and strength training, playing football with friends, and swimming.
+            </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 05 / PROJECTS -->
-    <section id="projects" data-section="projects" class="section">
+    <!-- 07 · PLANS (Full-width header + Balanced 2-column Bento row) -->
+    <section id="plans" data-section="plans" class="section reveal">
       <div class="container">
-        <p class="section-index" data-i18n="projects.index">05 / PROJECTS</p>
-        <div class="section-header-row">
-          <h2 class="section-title" data-i18n="projects.title">Selected Projects</h2>
-          <a class="inline-link" href="https://github.com/Sbrld" target="_blank" rel="noopener noreferrer" data-i18n="projects.moreGithub">github.com/Sbrld</a>
+        <div class="section-header-block">
+          <div class="section-eyebrow">
+            <span class="section-num">07</span>
+            <span class="mono-label" data-i18n="plans.eyebrow">Direction</span>
+          </div>
+          <h2 class="section-title" data-i18n="plans.title">Plans</h2>
         </div>
 
-        <div class="cards-grid two-col projects-grid">
-          <article class="card project-card">
-            <div class="card-meta-row">
-              <span class="mono-badge" data-i18n="projects.p1Type">ML Platform · Fullstack</span>
-              <span class="mono-muted">01</span>
+        <div class="bento-two">
+          <article class="bento-card">
+            <div class="card-top-meta">
+              <span class="mono-label accent-text" data-i18n="plans.stage1">Focus</span>
+              <span class="mono-label">01</span>
             </div>
-            <h3 class="card-title">CareerLens</h3>
-            <p class="card-body" data-i18n="projects.p1Desc">
-              ML platform for IT career analytics in Kazakhstan providing salary prediction and career reports built on 1,176 real vacancies. Compared 5 models via 5-fold cross-validation (Ridge, Random Forest, Extra Trees, Gradient Boosting, baseline) with NLP skill extraction.
+            <h3 class="card-title" data-i18n="plans.item1Title">Grow in Data Science</h3>
+            <p class="body-copy" data-i18n="plans.item1Desc">
+              Build stronger skills in statistical analysis, cross-validation, NLP, and ML engineering.
             </p>
-            <p class="methodology-note" data-i18n="projects.p1Note">
-              Methodology transparency: explicitly reports ~31% salary disclosure in the underlying vacancy dataset rather than extrapolating hidden pay.
-            </p>
-            <ul class="tag-list project-tags">
-              <li>Python</li>
-              <li>FastAPI</li>
-              <li>scikit-learn</li>
-              <li>React</li>
-              <li>Docker</li>
-            </ul>
           </article>
 
-          <article class="card project-card">
-            <div class="card-meta-row">
-              <span class="mono-badge" data-i18n="projects.p2Type">Team Project · Fullstack</span>
-              <span class="mono-muted">02</span>
+          <article class="bento-card">
+            <div class="card-top-meta">
+              <span class="mono-label" data-i18n="plans.stage2">Next step</span>
+              <span class="mono-label">02</span>
             </div>
-            <h3 class="card-title">FindIt</h3>
-            <p class="card-body" data-i18n="projects.p2Desc">
-              Team fullstack lost-and-found web application supporting item posts with photos, search and filtering, structured claim requests, owner approve/reject and mark-returned workflows, and JWT authentication.
+            <h3 class="card-title" data-i18n="plans.item2Title">Gain Practical Experience</h3>
+            <p class="body-copy" data-i18n="plans.item2Desc">
+              Work on real-world ML and fullstack projects through internships and engineering teams.
             </p>
-            <ul class="tag-list project-tags">
-              <li>Angular</li>
-              <li>Django</li>
-              <li>Django REST Framework</li>
-              <li>JWT</li>
-            </ul>
-          </article>
-
-          <article class="card project-card">
-            <div class="card-meta-row">
-              <span class="mono-badge" data-i18n="projects.p3Type">Web App · Unit-Tested</span>
-              <span class="mono-muted">03</span>
-            </div>
-            <h3 class="card-title">Smart Campus Room Checker</h3>
-            <p class="card-body" data-i18n="projects.p3Desc">
-              Campus room availability and booking validator that filters rooms by capacity and equipment, prevents past bookings, blocks reservations longer than 120 minutes, and rejects overlapping time slots — backed by unit tests.
-            </p>
-            <ul class="tag-list project-tags">
-              <li>React</li>
-              <li>TypeScript</li>
-              <li>Vite</li>
-              <li>Tailwind CSS</li>
-              <li>Vitest</li>
-            </ul>
-          </article>
-
-          <article class="card project-card">
-            <div class="card-meta-row">
-              <span class="mono-badge" data-i18n="projects.p4Type">Data Science · Experiments</span>
-              <span class="mono-muted">04</span>
-            </div>
-            <h3 class="card-title" data-i18n="projects.p4Title">Data Science Projects</h3>
-            <p class="card-body" data-i18n="projects.p4Desc">
-              Hands-on modeling and analysis experiments on real datasets covering credit scoring, statistical analysis and hypothesis testing (t-tests), and exploratory data analysis (EDA).
-            </p>
-            <ul class="tag-list project-tags">
-              <li>Python</li>
-              <li>Jupyter</li>
-              <li>pandas</li>
-              <li>scikit-learn</li>
-            </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 06 / FUTURE PLANS -->
-    <section id="plans" data-section="plans" class="section">
+    <!-- 08 · CONTACT (Full-width header + Balanced 2-column Bento layout) -->
+    <section id="contact" data-section="contact" class="section reveal">
       <div class="container">
-        <p class="section-index" data-i18n="plans.index">06 / FUTURE PLANS</p>
-        <h2 class="section-title" data-i18n="plans.title">Future Plans</h2>
-
-        <div class="plans-list">
-          <div class="plan-item">
-            <span class="mono-index">01</span>
-            <div>
-              <h3 class="plan-title" data-i18n="plans.item1Title">Deepen Data Science &amp; ML Engineering</h3>
-              <p class="card-body" data-i18n="plans.item1Desc">
-                Continue strengthening foundations in statistical analysis, classical ML, NLP, and model evaluation while completing ongoing coursework such as the Google Machine Learning Crash Course.
-              </p>
-            </div>
+        <div class="section-header-block">
+          <div class="section-eyebrow">
+            <span class="section-num">08</span>
+            <span class="mono-label" data-i18n="contact.eyebrow">Get in Touch</span>
           </div>
-          <div class="plan-item">
-            <span class="mono-index">02</span>
-            <div>
-              <h3 class="plan-title" data-i18n="plans.item2Title">Gain Practical Experience via Internships &amp; Production Projects</h3>
-              <p class="card-body" data-i18n="plans.item2Desc">
-                Join an engineering or data team through an internship or first role where I can ship reliable backend APIs, clean user interfaces, and data-driven features on real-world problems.
-              </p>
-            </div>
-          </div>
+          <h2 class="section-title" data-i18n="contact.title">Contact</h2>
+          <p class="section-deck" data-i18n="contact.fastest">
+            Reach out via GitHub or prepare a validated message draft below.
+          </p>
         </div>
-      </div>
-    </section>
 
-    <!-- 07 / CONTACT -->
-    <section id="contact" data-section="contact" class="section">
-      <div class="container">
-        <p class="section-index" data-i18n="contact.index">07 / CONTACT</p>
-        <h2 class="section-title" data-i18n="contact.title">Contact</h2>
-
-        <div class="contact-grid">
-          <div class="card contact-info-card">
-            <h3 class="card-kicker" data-i18n="contact.channelHeading">Public Channel</h3>
-            <p class="card-body" data-i18n="contact.channelIntro">
-              Open to internships, junior ML/fullstack roles, and collaborative technical projects. You can review my code and reach out publicly via GitHub.
-            </p>
-
-            <div class="contact-link-box">
-              <span class="mono-label">GITHUB</span>
-              <a class="inline-link contact-url" href="https://github.com/Sbrld" target="_blank" rel="noopener noreferrer">https://github.com/Sbrld</a>
-            </div>
-
-            <p class="contact-privacy-note" data-i18n="contact.omittedNote">
-              For privacy, personal phone numbers, home addresses, and academic grades are intentionally omitted from this public site.
+        <div class="bento-two contact-bento">
+          <div class="bento-card contact-info-card">
+            <h3 class="card-title" data-i18n="contact.channelsHeading">Public Links</h3>
+            <dl class="contact-channels">
+              <div class="channel-row">
+                <dt class="mono-label">GitHub</dt>
+                <dd class="channel-val">
+                  <a href="https://github.com/Sbrld" target="_blank" rel="noopener noreferrer">
+                    https://github.com/Sbrld ↗
+                  </a>
+                </dd>
+              </div>
+              <div class="channel-row">
+                <dt class="mono-label" data-i18n="contact.careerlensKey">CareerLens</dt>
+                <dd class="channel-val">
+                  <a href="https://github.com/Sbrld/CareerLens" target="_blank" rel="noopener noreferrer">
+                    https://github.com/Sbrld/CareerLens ↗
+                  </a>
+                </dd>
+              </div>
+            </dl>
+            <p class="body-copy-sm contact-note" data-i18n="contact.omittedNote">
+              Personal phone numbers, home addresses, personal email, and academic grades are intentionally omitted from this public site.
             </p>
           </div>
 
-          <div class="card contact-form-card">
-            <h3 class="card-kicker" data-i18n="contact.formHeading">Client-Side Message Draft</h3>
-            <p class="form-helper" data-i18n="contact.formIntro">
+          <div class="bento-card">
+            <h3 class="card-title" data-i18n="contact.formHeading">Write a message</h3>
+            <p class="body-copy-sm form-helper" data-i18n="contact.formIntro">
               This static site validates your message locally in the browser and prepares a clean copyable draft without sending or storing data on a server.
             </p>
 
-            <form id="contact-form" class="contact-form" novalidate>
-              <div class="form-field">
-                <label for="contact-name" data-i18n="contact.nameLabel">Name</label>
-                <input
-                  id="contact-name"
-                  name="name"
-                  type="text"
-                  autocomplete="name"
-                  required
-                  placeholder="Your name"
-                  data-i18n-attr="placeholder:contact.namePlaceholder"
-                >
-                <p class="field-error" id="error-name" role="alert" aria-live="polite"></p>
-              </div>
+            <p id="form-status" class="sr-only" aria-live="polite"></p>
 
-              <div class="form-field">
-                <label for="contact-email" data-i18n="contact.emailLabel">Email</label>
-                <input
-                  id="contact-email"
-                  name="email"
-                  type="email"
-                  autocomplete="email"
-                  required
-                  placeholder="you@example.com"
-                  data-i18n-attr="placeholder:contact.emailPlaceholder"
-                >
-                <p class="field-error" id="error-email" role="alert" aria-live="polite"></p>
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row-two">
+                <div class="form-field">
+                  <label for="contact-name" data-i18n="contact.nameLabel">Name</label>
+                  <input
+                    id="contact-name"
+                    name="name"
+                    type="text"
+                    autocomplete="name"
+                    maxlength="80"
+                    required
+                    aria-describedby="error-name"
+                    data-i18n-attr="aria-label:contact.nameLabel"
+                  >
+                  <p class="field-error" id="error-name"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-email" data-i18n="contact.emailLabel">Email</label>
+                  <input
+                    id="contact-email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    maxlength="254"
+                    required
+                    aria-describedby="error-email"
+                    data-i18n-attr="aria-label:contact.emailLabel"
+                  >
+                  <p class="field-error" id="error-email"></p>
+                </div>
               </div>
 
               <div class="form-field">
@@ -532,11 +846,12 @@
                   id="contact-message"
                   name="message"
                   rows="4"
+                  maxlength="2000"
                   required
-                  placeholder="Tell me about the internship, role, or project (at least 10 characters)..."
-                  data-i18n-attr="placeholder:contact.messagePlaceholder"
+                  aria-describedby="error-message"
+                  data-i18n-attr="aria-label:contact.messageLabel"
                 ></textarea>
-                <p class="field-error" id="error-message" role="alert" aria-live="polite"></p>
+                <p class="field-error" id="error-message"></p>
               </div>
 
               <div class="form-actions">
@@ -544,13 +859,13 @@
               </div>
             </form>
 
-            <div id="contact-result" class="form-result" role="status" aria-live="polite" hidden>
-              <p class="result-title" id="contact-result-title"></p>
+            <div id="contact-result" class="form-result" hidden>
+              <p class="result-title" id="contact-result-title" role="status"></p>
               <p class="result-note" id="contact-result-note"></p>
               <pre class="draft-preview" id="contact-draft-preview"></pre>
               <div class="result-actions">
                 <button type="button" class="btn btn-secondary btn-sm" id="copy-draft-btn" data-i18n="contact.copyBtn">Copy message draft</button>
-                <a class="inline-link" href="https://github.com/Sbrld" target="_blank" rel="noopener noreferrer" data-i18n="contact.openGithub">Open GitHub</a>
+                <a class="repo-link mono-label" href="https://github.com/Sbrld" target="_blank" rel="noopener noreferrer" data-i18n="contact.openGithub">Open GitHub ↗</a>
               </div>
             </div>
           </div>
@@ -558,30 +873,60 @@
       </div>
     </section>
 
-    <!-- 08 / PRIVACY -->
-    <section id="privacy" data-section="privacy" class="section">
+    <!-- 09 · PRIVACY (Full-width header + Crisp 2x2 Bento Card Grid, Zero Empty Void) -->
+    <section id="privacy" data-section="privacy" class="section reveal">
       <div class="container">
-        <p class="section-index" data-i18n="privacy.index">08 / PRIVACY</p>
-        <h2 class="section-title" data-i18n="privacy.title">Privacy &amp; Data Notice</h2>
-
-        <div class="card privacy-card">
-          <p class="card-body" data-i18n="privacy.summary">
+        <div class="section-header-block">
+          <div class="section-eyebrow">
+            <span class="section-num">09</span>
+            <span class="mono-label" data-i18n="privacy.eyebrow">Data Hygiene</span>
+          </div>
+          <h2 class="section-title" data-i18n="privacy.title">Privacy &amp; Data Notice</h2>
+          <p class="section-deck" data-i18n="privacy.summary">
             This website is a public, static academic portfolio with no user authentication, no backend database, no analytics scripts, and zero tracking cookies.
           </p>
-          <ul class="privacy-list">
-            <li data-i18n="privacy.item1">
-              Omitted personal information: personal phone numbers, street addresses, national ID numbers, personal email addresses, unpublished grades/GPA, and teammates' private details are intentionally excluded.
-            </li>
-            <li data-i18n="privacy.item2">
-              Browser storage: localStorage is used strictly to remember your selected display language (kk, ru, or en) under a single key ("portfolio_lang").
-            </li>
-            <li data-i18n="privacy.item3">
+        </div>
+
+        <div class="bento-two privacy-bento">
+          <article class="bento-card">
+            <div class="card-top-meta">
+              <span class="mono-label accent-text">01</span>
+              <span class="mono-label" data-i18n="privacy.card1Title">Omitted Data</span>
+            </div>
+            <p class="body-copy" data-i18n="privacy.item1">
+              Omitted personal information: personal phone numbers, street addresses, national ID numbers, personal email addresses, unpublished grades, and teammates' private details are intentionally excluded.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <div class="card-top-meta">
+              <span class="mono-label accent-text">02</span>
+              <span class="mono-label" data-i18n="privacy.card2Title">Browser Storage</span>
+            </div>
+            <p class="body-copy" data-i18n="privacy.item2">
+              Browser storage: localStorage is used strictly to remember your selected display language (kk, ru, or en) and light/dark theme preference ("portfolio_lang" and "portfolio_theme").
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <div class="card-top-meta">
+              <span class="mono-label accent-text">03</span>
+              <span class="mono-label" data-i18n="privacy.card3Title">Local Form Validation</span>
+            </div>
+            <p class="body-copy" data-i18n="privacy.item3">
               Contact form handling: all form validation runs locally in your browser; nothing is transmitted to or stored on a server.
-            </li>
-            <li data-i18n="privacy.item4">
-              External HTTPS assets: web fonts (Google Fonts) and technology icons (Simple Icons) are loaded exclusively over HTTPS and documented in LICENSES.md.
-            </li>
-          </ul>
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <div class="card-top-meta">
+              <span class="mono-label accent-text">04</span>
+              <span class="mono-label" data-i18n="privacy.card4Title">HTTPS Assets</span>
+            </div>
+            <p class="body-copy" data-i18n="privacy.item4">
+              External HTTPS assets: web fonts (Google Fonts) are loaded exclusively over HTTPS and documented in LICENSES.md.
+            </p>
+          </article>
         </div>
       </div>
     </section>
@@ -589,17 +934,50 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="footer-copy" data-i18n="footer.copy">Sabyrkhanov Aldair · KBTU Information Systems</p>
-      <div class="footer-links">
+      <div class="footer-meta">
+        <span class="mono-label" data-i18n="footer.copy">Sabyrkhanov Aldair · Almaty</span>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <span class="mono-label">
+          <span data-i18n="footer.updatedLabel">Updated:</span>
+          <span data-i18n="footer.updatedDate">December 2026</span>
+        </span>
+      </div>
+
+      <div class="footer-links mono-label">
         <a href="https://github.com/Sbrld/tsis01-24B031982" target="_blank" rel="noopener noreferrer" data-i18n="footer.repo">Repository</a>
         <a href="https://github.com/Sbrld" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="#top" data-i18n="footer.top">Back to top</a>
+        <a href="#top" id="back-to-top" data-i18n="footer.top">Top ↑</a>
       </div>
     </div>
   </footer>
 
+  <!-- Command Palette (⌘K / Ctrl+K) -->
+  <dialog id="cmd-palette" class="cmd-dialog" aria-labelledby="cmd-title">
+    <div class="cmd-box">
+      <div class="cmd-input-row">
+        <label for="cmd-input" id="cmd-title" class="sr-only" data-i18n="cmd.searchLabel">Search commands and sections</label>
+        <span class="mono-label cmd-prompt" aria-hidden="true">&gt;</span>
+        <input
+          id="cmd-input"
+          type="text"
+          autocomplete="off"
+          data-i18n-attr="aria-label:cmd.searchLabel"
+        >
+        <button type="button" class="text-btn mono-label" id="cmd-close-btn" data-i18n="cmd.esc">Esc</button>
+      </div>
+      <ul id="cmd-list" class="cmd-list" role="listbox" aria-label="Command palette results" data-i18n-attr="aria-label:cmd.listAria"></ul>
+      <div class="cmd-footer mono-label">
+        <span data-i18n="cmd.hintKeys">↑↓ navigate · Enter run · Esc close</span>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast mono-label" role="status" aria-live="polite" hidden></div>
+
   <script src="js/i18n.js"></script>
-  <script src="js/icon-cloud.js"></script>
+  <script src="js/gradient-field.js"></script>
+  <script src="js/embedding-space.js"></script>
+  <script src="js/command-palette.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

@@ -16,13 +16,18 @@ The website follows a **zero-build static architecture** directly inside `src/` 
 
 ```text
 src/
-├── index.html          # Semantic HTML5 document with all 8 data-section landmarks
+├── index.html                 # Semantic HTML5 document with all 8 data-section landmarks, CSP & JSON-LD
+├── og-image.png               # Static 1200x630 Open Graph preview card
+├── sitemap.xml                # Static HTTPS sitemap
 ├── css/
-│   └── styles.css      # Design tokens, responsive grid/flex rules, editorial typography
+│   └── styles.css             # Lab notebook / editorial tokens (Dark #0B0D10 & Paper Light #F4F1EA)
 └── js/
-    ├── i18n.js         # Modular kk, ru, en translation dictionaries (source of truth)
-    ├── icon-cloud.js   # Vanilla JS 3D Tech Icon Cloud (Fibonacci sphere + reduced motion)
-    └── app.js          # Language switcher, mobile menu, contact validation, DOM wiring
+    ├── boot.js                # Synchronous head boot script (saved theme & anti-flash i18n-pending)
+    ├── i18n.js                # Modular en, ru, kk translation dictionaries (source of truth)
+    ├── gradient-field.js      # Hero Canvas 2D loss-landscape contour & gradient-descent particle field
+    ├── embedding-space.js     # Interactive Skill Map grouped by domain and project usage
+    ├── command-palette.js     # Native <dialog> ⌘K / Ctrl+K command palette
+    └── app.js                 # Language switch, theme toggle, deterministic scroll-spy, mobile nav & form validation
 ```
 
 ### Semantic page structure
@@ -41,20 +46,18 @@ src/
   8. `<section id="privacy" data-section="privacy">` — Plain-language disclosure of omitted private fields, `localStorage` usage, and client-side form scope.
 - `<footer>` displays copyright/student attribution, HTTPS repository link, and quick back-to-top anchor.
 
-### Visual aesthetic direction
+### Visual aesthetic direction & final interactive modules
 
-The interface uses a **restrained, editorial engineer aesthetic** inspired by minimalist developer portfolios (such as Andrej Karpathy and Mihail Eric):
+The implemented interface follows a **"Lab notebook / model card" editorial aesthetic**:
 
-- **Palette:** High-contrast neutral surfaces (crisp off-white `#FAFAFA` / white `#FFFFFF` backgrounds, deep charcoal `#111827` primary text, muted slate `#4B5563` secondary text, subtle `#E5E7EB` hairline borders, and a single restrained cobalt/ink accent `#1D4ED8` for links and active states).
-- **Typography:** `Inter` for crisp body/heading legibility and `JetBrains Mono` for section indices, tech tags, dates, and code-like metadata, with disciplined line lengths (`65–75ch`) and generous vertical rhythm.
-- **Anti-patterns avoided:** Zero generic purple-neon AI-slop gradients, zero glassmorphic bloat, zero pulsing badges, and zero decorative emoji filler.
-
-### Interactive 3D Tech Icon Cloud widget
-
-Placed beside/below the categorized skills list inside `data-section="intro"`, inspired conceptually by Magic UI Icon Cloud:
-
-- **Implementation:** Pure vanilla JS (`src/js/icon-cloud.js`) distributing ~18 core technology icons (Python, TypeScript, JavaScript, FastAPI, Django, React, Angular, Tailwind CSS, Vite, PostgreSQL, pandas, NumPy, scikit-learn, Jupyter, Git, GitHub, Docker, Vitest) evenly on a 3D Fibonacci sphere projected onto an HTML `<canvas>` (or responsive SVG sprite layer) using HTTPS Simple Icons SVGs (`https://cdn.simpleicons.org/...`) with clean crisp text-badge fallback if an image fails to load.
-- **Interaction & accessibility:** Gentle idle rotation and subtle pointer tilt on hover/drag without capturing vertical page scroll on touchscreens; pauses rotation automatically when `prefers-reduced-motion: reduce` is enabled; accompanied by the full categorized semantic HTML skill list so screen readers and keyboard users never lose information.
+- **Palette:** Primary Dark Lab theme (`#0B0D10` background, `#12151A` surface cards with subtle `inset 0 1px 0 rgba(255,255,255,0.06)` top highlights, `#232830` hairline borders, `#F3F4F6` headings, `#D1D5DB` body text, single Signal Orange accent `#FF7A45`, plus `#4CC3D9` cyan / `#5B6B7F` steel for data visuals) paired with a toggleable Paper Light theme (`#F4F1EA` background, `#111827` headings, `#374151` body, `#C2410C` AA-darkened accent).
+- **Layout & typography:** Full-width section headers above balanced 2-column / 2×2 / 3-column Bento grids (zero empty left voids), `64px` desktop / `44px` mobile vertical rhythm, `IBM Plex Sans` (display/headings: `h2` `clamp(1.85rem, 3.2vw, 2.4rem)`, card `h3` `1.2rem–1.3rem`), `Golos Text` (`17px` desktop / `16px` mobile, `line-height: 1.62`), and `JetBrains Mono` (`0.8125rem` / `13px` floor) loaded over HTTPS Google Fonts with full Kazakh/Russian `cyrillic-ext` coverage.
+- **Interactive engineering modules:**
+  - `src/js/gradient-field.js` — Hero loss-landscape contour field with downhill particles, cursor local minimum, DPR <= 2, offscreen/hidden-tab pausing, and static contour fallback under `prefers-reduced-motion`.
+  - `src/js/embedding-space.js` — Interactive Skill Map grouped by domain and project usage with dynamic 6-candidate label collision avoidance, hover/tap project-proof tooltips, clickable group-to-project highlighting (zero initial dimming), and an accessible 2×2 Bento skill breakdown directly underneath.
+  - **CareerLens Interactive ML Pipeline SVG Diagram** (`src/index.html` + `src/js/app.js`) — 5-stage horizontal-to-vertical vector pipeline (`1,176 KZ IT Vacancies` -> `Cleaning & ~31% Salary Filter` -> `NLP Skill Extraction` -> `5-Fold CV` -> `FastAPI + React Report`) with interactive click/hover technical details in `kk`, `ru`, and `en`.
+  - **Compact Interactive CLI Mini-Terminal** (`src/index.html` + `src/js/app.js`) — Preset command chips and live input supporting `whoami`, `stack`, `projects`, `plans`, `help`, and `clear` in all three languages.
+  - `src/js/command-palette.js` — Keyboard-first `⌘K` / `Ctrl+K` `<dialog>` palette for section navigation, GitHub/CareerLens links, theme toggling, and language switching.
 
 ## Navigation
 
@@ -78,7 +81,7 @@ Placed beside/below the categorized skills list inside `data-section="intro"`, i
 
 ## Storage
 
-- **Client-side only (`localStorage`):** One single key (`portfolio_lang`) stores `"kk"`, `"ru"`, or `"en"` so language selection persists across page reloads. If `localStorage` is disabled or throws (e.g., strict private browsing), `app.js` degrades gracefully to in-memory state with default language `en`.
+- **Client-side only (`localStorage`):** Two non-sensitive UI preference keys (`portfolio_lang`: `"kk"` | `"ru"` | `"en"` and `portfolio_theme`: `"dark"` | `"light"`) persist across reloads, booted synchronously in `src/js/boot.js` to prevent visual flash. If `localStorage` is disabled, the app degrades gracefully to in-memory state.
 - **No cookies, no tracking, no backend DB:** The site sets zero HTTP/JS cookies, includes zero analytics SDKs, has no authentication (`has_auth: false`), and keeps contact form drafts solely in transient DOM memory.
 
 ## Design decisions and trade-offs
@@ -92,8 +95,7 @@ Placed beside/below the categorized skills list inside `data-section="intro"`, i
 
 ## Reused components
 
-All external assets and conceptual references planned for Stage 2 are logged in [LICENSES.md](../LICENSES.md):
+All external assets are logged in [LICENSES.md](../LICENSES.md):
 
-1. **Simple Icons (`CC0-1.0`):** Technology vector icons loaded via HTTPS (`https://cdn.simpleicons.org`) for the 3D Tech Icon Cloud (with clean text-badge fallback if offline).
-2. **Google Fonts — `Inter` & `JetBrains Mono` (`SIL OFL-1.1`):** Loaded via HTTPS (`https://fonts.googleapis.com`) with native system font fallbacks (`system-ui`, `ui-monospace`).
-3. **Magic UI Icon Cloud (`MIT`, concept reference only):** Visual/interaction inspiration for the rotating 3D sphere of technology icons; implemented from scratch in vanilla JavaScript without importing React or third-party component packages.
+1. **Google Fonts — `IBM Plex Sans`, `Golos Text`, & `JetBrains Mono` (`SIL OFL-1.1`):** Loaded via HTTPS (`https://fonts.googleapis.com`) with native system font fallbacks and full `cyrillic-ext` (Kazakh/Russian) coverage.
+2. **All interactive visuals and UI modules** (`gradient-field.js`, `embedding-space.js`, `command-palette.js`, `app.js`) are 100% self-authored dependency-free vanilla JavaScript.

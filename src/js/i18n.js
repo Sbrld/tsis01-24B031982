@@ -4,176 +4,254 @@
   var TRANSLATIONS = {
     en: {
       meta: {
-        title: "Sabyrkhanov Aldair — Information Systems, Fullstack & ML",
+        title: "Sabyrkhanov Aldair | ML & Fullstack Portfolio",
         description:
-          "Personal portfolio of Sabyrkhanov Aldair, 3rd-year Information Systems student at KBTU focused on fullstack software engineering and data science / machine learning."
+          "Personal portfolio of Sabyrkhanov Aldair, 3rd-year Information Systems student at KBTU in Almaty. Building ML models and web products from real data, including CareerLens."
       },
       a11y: {
         skip: "Skip to main content",
-        home: "Sabyrkhanov Aldair — Home",
+        home: "Sabyrkhanov Aldair, Home",
         primaryNav: "Primary navigation",
         mobileNav: "Mobile navigation",
         langGroup: "Language selection",
         toggleMenu: "Toggle navigation menu"
       },
+      theme: {
+        switchToLight: "Switch to paper light theme",
+        switchToDark: "Switch to dark lab theme"
+      },
       header: {
-        brand: "Sabyrkhanov Aldair"
+        brand: "Sabyrkhanov Aldair",
+        brandMeta: "KBTU · ML/DS"
       },
       nav: {
-        intro: "Intro",
+        intro: "Overview",
+        projects: "CareerLens",
+        skills: "Skills",
         education: "Education",
         subjects: "Subjects",
-        activities: "Activities",
-        projects: "Projects",
+        activities: "Now",
         plans: "Plans",
         contact: "Contact",
         privacy: "Privacy"
       },
-      intro: {
-        index: "01 / INTRO",
+      hero: {
+        status: "Open to DS, ML, and fullstack internships (Almaty or remote)",
+        fieldCaption: "L(θ) · gradient descent field",
         name: "Sabyrkhanov Aldair",
-        subtitle: "Information Systems (3rd year), KBTU — Almaty",
-        bioPrimary:
-          "I work at the intersection of software development and data — building web applications and machine learning models that answer real-world questions end-to-end, from data collection and cleaning to backend services, APIs, and user interfaces.",
-        bioSecondary:
-          "Currently looking for internships, a first engineering role, or practical projects in machine learning and fullstack development.",
-        ctaProjects: "View projects",
-        ctaGithub: "GitHub profile",
-        ctaContact: "Contact",
-        cloudAria: "Interactive 3D technology icon cloud",
-        cloudTitle: "TECH STACK SPHERE",
-        cloudPause: "Pause",
-        cloudResume: "Resume",
-        cloudCanvasAria:
-          "3D interactive sphere of technology icons: Python, TypeScript, JavaScript, HTML5, CSS3, FastAPI, Django, React, Angular, Tailwind CSS, Vite, pandas, NumPy, scikit-learn, Jupyter, Git, GitHub, Docker, Vitest",
-        cloudHint: "Move cursor or drag to rotate",
-        cloudReducedMotion: "Reduced motion active — drag to inspect",
-        skillsHeading: "Technical Skills",
-        skillsNote: "Full structured breakdown corresponding to the interactive sphere above.",
-        skillsAria: "Categorized technical skills"
+        tagline: "Building ML models and web products from real data.",
+        sub: "Information Systems (3rd year), KBTU · Almaty",
+        angle:
+          "I take projects from data collection and cleaning through model evaluation, backend APIs, and clean user interfaces.",
+        ctaCareerLens: "See CareerLens",
+        ctaGithub: "GitHub",
+        ctaContact: "Contact"
+      },
+      about: {
+        heading: "About",
+        title: "Software engineering meets applied data work",
+        p1:
+          "I work at the intersection of software development and data. I like practical problems with measurable answers, such as estimating IT salaries on Kazakhstan's job market and identifying which technical skills matter most.",
+        p2:
+          "Right now I am focused on machine learning evaluation, NLP, and fullstack engineering. I am looking for an internship, a first engineering role, or applied ML projects with a team that cares about reliable data work."
+      },
+      cli: {
+        title: "aldair@kbtu:~ (interactive)",
+        chipsAria: "Quick terminal commands",
+        inputLabel: "Enter terminal command",
+        run: "Run",
+        outWhoami: "Sabyrkhanov Aldair | KBTU Information Systems (3rd year), Almaty.\nFocus: ML modeling, NLP, and fullstack web apps.",
+        outStack: "ML/Data: Python, pandas, NumPy, scikit-learn, Jupyter, NLP, 5-fold CV\nWeb/Ops: FastAPI, Django/DRF, React, Angular, TypeScript, Docker, Git",
+        outProjects: "01 CareerLens (1,176 KZ IT vacancies, 5-fold CV, FastAPI + React)\n02 Data Science Projects (credit scoring, t-tests, EDA)\n03 FindIt (team fullstack lost-and-found, Angular + Django DRF)\n04 Smart Campus Room Checker (React, TypeScript, Vitest)",
+        outPlans: "Grow in Data Science and ML engineering; gain practical experience through internships and real-world projects.",
+        outHelp: "Available commands: whoami, stack, projects, plans, help, clear",
+        outUnknown: "Unknown command \"{cmd}\". Type \"help\" to list commands."
+      },
+      metrics: {
+        aria: "CareerLens verified scope metrics",
+        m1Label: "Real KZ IT vacancies",
+        m2Label: "Models compared (5-fold CV)",
+        m3Label: "Disclosed salary share"
       },
       skills: {
-        languages: "Languages",
-        backend: "Backend",
-        frontend: "Frontend",
-        dataml: "Data / ML",
-        cv: "cross-validation",
-        tools: "Tools"
+        eyebrow: "Technical Stack",
+        heading: "Interactive Skill Map",
+        deck:
+          "Skills grouped by domain and linked to project usage. Hover or tap a point to see where it was used, or select a group to highlight matching projects below.",
+        canvasCaption: "Grouped by domain and project usage · drag to pan",
+        canvasAria:
+          "Interactive skill map grouped into ML & Data, Applied ML / NLP, Backend & Ops, and Frontend",
+        resetView: "Reset view",
+        clustersLabel: "Domain groups",
+        clusterGroupAria: "Skill group filter",
+        clusterAll: "All domains",
+        clusterMl: "ML & Data",
+        clusterAi: "Applied ML / NLP",
+        clusterBackend: "Backend & Ops",
+        clusterFrontend: "Frontend",
+        selectionHint: "All projects are shown at full visibility. Pick a group to highlight matching projects.",
+        selectedClusterMsg: "Highlighting projects using {cluster} ({count} matched).",
+        plainAria: "Structured skills list",
+        mlList:
+          "Python, pandas, NumPy, scikit-learn, Jupyter, cross-validation, feature engineering, NLP, hypothesis testing",
+        aiList:
+          "NLP skill extraction in CareerLens, Python / scikit-learn / FastAPI ML pipelines, Google Machine Learning Crash Course (in progress)",
+        backendList: "FastAPI, Django / DRF, REST APIs, JWT, Docker, Git",
+        frontendList: "TypeScript, JavaScript, HTML/CSS, React, Angular, Tailwind CSS, Vite, Vitest",
+        proofCareerLens: "CareerLens",
+        proofDs: "Data Science Projects (credit scoring, t-tests, EDA)",
+        proofFindIt: "FindIt",
+        proofCampus: "Smart Campus Room Checker",
+        proofGoogleMl: "Google Machine Learning Crash Course (in progress)"
+      },
+      careerlens: {
+        kicker: "Featured Case Study",
+        title: "CareerLens: Kazakhstan IT Career Analytics",
+        subtitle:
+          "Salary prediction, NLP skill extraction, and career reports built on real job postings from Kazakhstan.",
+        repoCta: "GitHub repository",
+        qKey: "01 · Question",
+        qVal:
+          "What is a realistic market salary for an IT specialist in Kazakhstan, and which missing skills matter most?",
+        dataKey: "02 · Data",
+        dataVal:
+          "1,176 real Kazakhstan IT job postings, with ~31% disclosing a salary. Technology features were extracted from vacancy text using NLP, with no synthetic salary rows.",
+        approachKey: "03 · Approach",
+        approachVal:
+          "Compared 5 models via 5-fold cross-validation: baseline, Ridge, Random Forest, Extra Trees, and Gradient Boosting, combined with NLP skill extraction from vacancy descriptions.",
+        productKey: "04 · Product",
+        productVal:
+          "End-to-end web app generating salary predictions and career reports, packaged with a FastAPI backend, a React frontend, and Docker.",
+        resultsKey: "05 · Results",
+        resultsVal:
+          "5 models (Baseline, Ridge, Random Forest, Extra Trees, Gradient Boosting) evaluated consistently via 5-fold cross-validation on 1,176 real vacancies.",
+        limitsKey: "06 · Limitations",
+        limitsVal:
+          "Only ~31% of vacancies disclose a salary, introducing selection bias. Estimated effects reflect observed market associations rather than causal proof.",
+        stackKey: "07 · Stack"
+      },
+      pipeline: {
+        heading: "Interactive ML Pipeline",
+        hint: "Click or hover a stage to inspect",
+        groupAria: "CareerLens ML pipeline stages",
+        s0Title: "1,176 KZ IT Vacancies",
+        s0Sub: "Raw collection",
+        s0Detail: "Collected 1,176 real IT job postings from Kazakhstan covering titles, descriptions, and listed requirements.",
+        s1Title: "Cleaning & ~31% Salary Filter",
+        s1Sub: "No synthetic rows",
+        s1Detail: "Cleaned vacancy records and retained only postings with disclosed pay (~31%), explicitly documenting selection bias without synthetic salary rows.",
+        s2Title: "NLP Skill Extraction",
+        s2Sub: "Tech feature matrix",
+        s2Detail: "Parsed free-text vacancy descriptions with NLP to extract structured technical skills for modeling and gap analysis.",
+        s3Title: "5-Fold CV (5 Models)",
+        s3Sub: "Baseline · Ridge · RF · ET · GBDT",
+        s3Detail: "Benchmarked 5 models consistently via 5-fold cross-validation: Baseline, Ridge, Random Forest, Extra Trees, and Gradient Boosting.",
+        s4Title: "FastAPI + React Report",
+        s4Sub: "Dockerized product",
+        s4Detail: "Delivered salary forecasts and skill-gap career reports through a FastAPI backend and React frontend packaged in Docker."
+      },
+      otherProjects: {
+        heading: "Other Projects",
+        allVisible: "Showing all 4 projects",
+        filteredStatus: "Highlighted {count} of 4 projects ({cluster})",
+        p1Title: "Data Science Projects",
+        p1Desc:
+          "Experiments on real datasets covering credit scoring, statistical analysis and hypothesis testing (t-tests), and EDA.",
+        p2Desc:
+          "Team fullstack lost-and-found web app with photo posts, search and filters, claim workflow, owner approval and return status, and JWT auth.",
+        p3Desc:
+          "Campus room availability and booking validator filtering by capacity and equipment, blocking past bookings, overlaps, and slots over 120 minutes, backed by unit tests."
       },
       education: {
-        index: "02 / EDUCATION",
+        eyebrow: "Academic Background",
         title: "Education",
         kbtuBadge: "University · 3rd Year",
-        kbtuCity: "Almaty",
         kbtuName: "Kazakh-British Technical University (KBTU)",
-        kbtuMajor: "Major: Information Systems",
-        kbtuDesc:
-          "Undergraduate studies focused on software engineering fundamentals, database systems, computer networks, algorithms, and fullstack web development.",
-        schoolBadge: "High School",
-        schoolCity: "Almaty",
+        kbtuLocation: "Almaty",
+        kbtuDegree: "KBTU · Information Systems (3rd year)",
         schoolName: "Lyceum No. 178, Almaty",
-        schoolSub: "Previous Secondary Education",
-        schoolDesc:
-          "Completed high school education prior to enrolling in the Information Systems program at KBTU."
+        schoolLabel: "High School",
+        schoolDesc: "Previous high school before KBTU."
       },
       subjects: {
-        index: "03 / SUBJECTS",
-        title: "Completed University Subjects",
-        count: "8 courses",
+        title: "Completed Subjects",
+        count: "8 KBTU courses",
         s1Title: "Algorithms and Data Structures",
-        s1Detail: "C++ — core data structures, algorithmic problem solving, and complexity analysis.",
+        s1Detail: "C++",
         s2Title: "Object-Oriented Programming",
-        s2Detail: "Java — class design, encapsulation, inheritance, polymorphism, and modular architecture.",
+        s2Detail: "Java",
         s3Title: "Computer Architecture",
-        s3Detail: "Hardware organization, instruction execution, memory hierarchy, and low-level system concepts.",
+        s3Detail: "Hardware organization and memory hierarchy",
         s4Title: "Computer Networks",
-        s4Detail: "Network layers, TCP/IP fundamentals, routing concepts, and client-server communication.",
+        s4Detail: "TCP/IP, routing, and network protocols",
         s5Title: "Database Systems",
-        s5Detail: "PostgreSQL — relational modeling, normalization, SQL querying, and schema design.",
+        s5Detail: "PostgreSQL, relational design, and SQL",
         s6Title: "Web Development",
-        s6Detail: "Angular, React, Django, and Django REST Framework — end-to-end client and API development.",
+        s6Detail: "Angular, React, Django, Django REST Framework",
         s7Title: "Software Engineering",
-        s7Detail: "Requirements engineering, architecture, documentation, testing, and structured delivery.",
+        s7Detail: "Requirements, architecture, testing, and delivery",
         s8Title: "Cybersecurity Fundamentals",
-        s8Detail: "Foundational security principles with basic hands-on familiarity in Metasploit, Wireshark, and Sguil."
+        s8Detail: "Basic familiarity with Metasploit, Wireshark, and Sguil"
       },
       activities: {
-        index: "04 / ACTIVITIES",
-        title: "Achievements, Learning & Hobbies",
-        learningHeading: "Courses & Certificates",
+        eyebrow: "Learning & Extracurriculars",
+        title: "Activities & Now",
+        nowHeading: "Now",
+        nowTitle: "Current Focus",
+        nowDate: "December 2026",
+        nowBody:
+          "Working through Google Machine Learning Crash Course, improving CareerLens evaluation and NLP feature extraction, and applying for ML and fullstack internships.",
+        certLabel: "Completed",
+        courseLabel: "Self-study",
         nfactorialTitle: "nFactorial Data Science",
         nfactorialBadge: "Gold Certificate",
-        nfactorialDesc:
-          "Completed intensive Data Science training covering Python data analysis, modeling, and practical ML workflows, earning a Gold Certificate.",
+        nfactorialDesc: "Completed the nFactorial Data Science course with a Gold Certificate.",
         googleTitle: "Google Machine Learning Crash Course",
         googleBadge: "In progress",
-        googleDesc:
-          "Independent self-study in free time alongside additional online technical courses to strengthen machine learning intuition and fundamentals.",
-        hobbiesHeading: "Sports & Extracurriculars",
-        gymTitle: "Gym & Strength Training",
-        gymDesc: "Consistent strength training for discipline, focus, and physical endurance.",
-        footballTitle: "Football with Friends",
-        footballDesc: "Regular team matches with friends that reinforce communication and teamwork.",
-        swimmingTitle: "Swimming",
-        swimmingDesc: "Cardio and recovery routine that keeps long study and coding blocks sustainable."
-      },
-      projects: {
-        index: "05 / PROJECTS",
-        title: "Selected Projects",
-        moreGithub: "github.com/Sbrld",
-        p1Type: "ML Platform · Fullstack",
-        p1Desc:
-          "ML platform for IT career analytics in Kazakhstan providing salary prediction and career reports built on 1,176 real vacancies. Compared 5 models via 5-fold cross-validation (Ridge, Random Forest, Extra Trees, Gradient Boosting, baseline) with NLP skill extraction.",
-        p1Note:
-          "Methodology transparency: explicitly reports ~31% salary disclosure in the underlying vacancy dataset rather than extrapolating hidden pay.",
-        p2Type: "Team Project · Fullstack",
-        p2Desc:
-          "Team fullstack lost-and-found web application supporting item posts with photos, search and filtering, structured claim requests, owner approve/reject and mark-returned workflows, and JWT authentication.",
-        p3Type: "Web App · Unit-Tested",
-        p3Desc:
-          "Campus room availability and booking validator that filters rooms by capacity and equipment, prevents past bookings, blocks reservations longer than 120 minutes, and rejects overlapping time slots — backed by unit tests.",
-        p4Type: "Data Science · Experiments",
-        p4Title: "Data Science Projects",
-        p4Desc:
-          "Hands-on modeling and analysis experiments on real datasets covering credit scoring, statistical analysis and hypothesis testing (t-tests), and exploratory data analysis (EDA)."
+        googleDesc: "Taking online ML courses in free time alongside university studies.",
+        sportsTitle: "Sports & Hobbies",
+        sportsMeta: "Offline",
+        sportsDesc: "Gym and strength training, playing football with friends, and swimming."
       },
       plans: {
-        index: "06 / FUTURE PLANS",
-        title: "Future Plans",
-        item1Title: "Deepen Data Science & ML Engineering",
-        item1Desc:
-          "Continue strengthening foundations in statistical analysis, classical ML, NLP, and model evaluation while completing ongoing coursework such as the Google Machine Learning Crash Course.",
-        item2Title: "Gain Practical Experience via Internships & Production Projects",
-        item2Desc:
-          "Join an engineering or data team through an internship or first role where I can ship reliable backend APIs, clean user interfaces, and data-driven features on real-world problems."
+        eyebrow: "Direction",
+        title: "Plans",
+        stage1: "Focus",
+        stage2: "Next step",
+        item1Title: "Grow in Data Science",
+        item1Desc: "Build stronger skills in statistical analysis, cross-validation, NLP, and ML engineering.",
+        item2Title: "Gain Practical Experience",
+        item2Desc: "Work on real-world ML and fullstack projects through internships and engineering teams."
       },
       contact: {
-        index: "07 / CONTACT",
+        eyebrow: "Get in Touch",
         title: "Contact",
-        channelHeading: "Public Channel",
-        channelIntro:
-          "Open to internships, junior ML/fullstack roles, and collaborative technical projects. You can review my code and reach out publicly via GitHub.",
+        channelsHeading: "Public Links",
+        fastest: "Reach out via GitHub or prepare a validated message draft below.",
+        careerlensKey: "CareerLens",
         omittedNote:
-          "For privacy, personal phone numbers, home addresses, and academic grades are intentionally omitted from this public site.",
-        formHeading: "Client-Side Message Draft",
+          "Personal phone numbers, home addresses, personal email, and academic grades are intentionally omitted from this public site.",
+        formHeading: "Write a message",
         formIntro:
           "This static site validates your message locally in the browser and prepares a clean copyable draft without sending or storing data on a server.",
         nameLabel: "Name",
-        namePlaceholder: "Your name",
         emailLabel: "Email",
-        emailPlaceholder: "you@example.com",
         messageLabel: "Message",
-        messagePlaceholder: "Tell me about the internship, role, or project (at least 10 characters)...",
         submitBtn: "Validate & prepare draft",
         copyBtn: "Copy message draft",
         copiedBtn: "Copied to clipboard",
-        openGithub: "Open GitHub",
+        draftCopiedToast: "Message draft copied to clipboard.",
+        openGithub: "Open GitHub ↗",
+        formStatusInvalid: "Please correct the highlighted form errors.",
         errNameRequired: "Please enter your name.",
         errNameShort: "Name must be at least 2 characters.",
+        errNameLong: "Name must be 80 characters or fewer.",
         errEmailRequired: "Please enter your email address.",
         errEmailInvalid: "Please enter a valid email address (for example, name@example.com).",
+        errEmailLong: "Email must be 254 characters or fewer.",
         errMessageRequired: "Please enter a message.",
         errMessageShort: "Message must be at least 10 characters.",
+        errMessageLong: "Message must be 2,000 characters or fewer.",
         resultTitle: "Draft validated locally in your browser",
         resultNote:
           "No data was sent to any server. Copy this formatted draft below and connect via GitHub.",
@@ -182,423 +260,678 @@
         draftMessage: "Message"
       },
       privacy: {
-        index: "08 / PRIVACY",
+        eyebrow: "Data Hygiene",
         title: "Privacy & Data Notice",
+        card1Title: "Omitted Data",
+        card2Title: "Browser Storage",
+        card3Title: "Local Form Validation",
+        card4Title: "HTTPS Assets",
         summary:
           "This website is a public, static academic portfolio with no user authentication, no backend database, no analytics scripts, and zero tracking cookies.",
         item1:
-          "Omitted personal information: personal phone numbers, street addresses, national ID numbers, personal email addresses, unpublished grades/GPA, and teammates' private details are intentionally excluded.",
+          "Omitted personal information: personal phone numbers, street addresses, national ID numbers, personal email addresses, unpublished grades, and teammates' private details are intentionally excluded.",
         item2:
-          "Browser storage: localStorage is used strictly to remember your selected display language (kk, ru, or en) under a single key (\"portfolio_lang\").",
+          "Browser storage: localStorage is used strictly to remember your selected display language (kk, ru, or en) and light/dark theme preference (\"portfolio_lang\" and \"portfolio_theme\").",
         item3:
           "Contact form handling: all form validation runs locally in your browser; nothing is transmitted to or stored on a server.",
         item4:
-          "External HTTPS assets: web fonts (Google Fonts) and technology icons (Simple Icons) are loaded exclusively over HTTPS and documented in LICENSES.md."
+          "External HTTPS assets: web fonts (Google Fonts) are loaded exclusively over HTTPS and documented in LICENSES.md."
       },
       footer: {
-        copy: "Sabyrkhanov Aldair · KBTU Information Systems",
+        copy: "Sabyrkhanov Aldair · Almaty",
+        updatedLabel: "Updated:",
+        updatedDate: "December 2026",
         repo: "Repository",
-        top: "Back to top"
+        top: "Top ↑"
+      },
+      cmd: {
+        trigger: "Command",
+        openAria: "Open command palette",
+        searchLabel: "Search commands and sections",
+        esc: "Esc",
+        listAria: "Command palette results",
+        hintKeys: "↑↓ navigate · Enter run · Esc close",
+        noMatches: "No matching commands.",
+        catNav: "Navigate",
+        catAction: "Action",
+        catPref: "Preference",
+        actIntro: "Jump to Overview & About",
+        actSkills: "Jump to Interactive Skill Map",
+        actCareerLens: "Jump to CareerLens Case Study",
+        actEducation: "Jump to Education",
+        actSubjects: "Jump to Completed Subjects",
+        actActivities: "Jump to Activities & Now",
+        actPlans: "Jump to Plans",
+        actContact: "Jump to Contact",
+        actPrivacy: "Jump to Privacy Notice",
+        actGithub: "Open GitHub Profile",
+        actCareerLensRepo: "Open CareerLens Repository",
+        actTheme: "Toggle Dark / Paper Light Theme",
+        actLangEn: "Switch Language to English (EN)",
+        actLangRu: "Switch Language to Russian (RU)",
+        actLangKk: "Switch Language to Kazakh (KZ)"
       }
     },
 
     ru: {
       meta: {
-        title: "Сабырханов Алдаир — Информационные системы, Fullstack и ML",
+        title: "Сабырханов Алдаир | ML и Fullstack портфолио",
         description:
-          "Персональное портфолио Сабырханова Алдаира, студента 3-го курса КБТУ (Информационные системы), специализирующегося на fullstack-разработке и Data Science / Machine Learning."
+          "Персональное портфолио Сабырханова Алдаира, студента 3-го курса КБТУ (Информационные системы, Алматы). Создание ML-моделей и веб-продуктов на реальных данных, включая CareerLens."
       },
       a11y: {
         skip: "Перейти к основному содержанию",
-        home: "Сабырханов Алдаир — На главную",
+        home: "Сабырханов Алдаир, На главную",
         primaryNav: "Основная навигация",
         mobileNav: "Мобильная навигация",
         langGroup: "Выбор языка",
         toggleMenu: "Открыть или закрыть меню навигации"
       },
+      theme: {
+        switchToLight: "Переключить на светлую «бумажную» тему",
+        switchToDark: "Переключить на тёмную тему"
+      },
       header: {
-        brand: "Сабырханов Алдаир"
+        brand: "Сабырханов Алдаир",
+        brandMeta: "КБТУ · ML/DS"
       },
       nav: {
-        intro: "О себе",
+        intro: "Обзор",
+        projects: "CareerLens",
+        skills: "Навыки",
         education: "Образование",
         subjects: "Дисциплины",
-        activities: "Активности",
-        projects: "Проекты",
+        activities: "Сейчас",
         plans: "Планы",
         contact: "Контакты",
         privacy: "Приватность"
       },
-      intro: {
-        index: "01 / О СЕБЕ",
+      hero: {
+        status: "Открыт к стажировкам по DS, ML и fullstack (Алматы или удалённо)",
+        fieldCaption: "L(θ) · поле градиентного спуска",
         name: "Сабырханов Алдаир",
-        subtitle: "Информационные системы (3-й курс), КБТУ — Алматы",
-        bioPrimary:
-          "Работаю на стыке разработки программного обеспечения и анализа данных: создаю веб-приложения и ML-модели, которые решают практические задачи целиком — от сбора и очистки данных до бэкенда, API и пользовательского интерфейса.",
-        bioSecondary:
-          "Ищу стажировку, первую позицию в разработке или интересные проекты в области Machine Learning и fullstack-разработки.",
-        ctaProjects: "Смотреть проекты",
-        ctaGithub: "Профиль GitHub",
-        ctaContact: "Связаться",
-        cloudAria: "Интерактивная 3D-сфера технологий",
-        cloudTitle: "3D-СФЕРА СТЕКА",
-        cloudPause: "Пауза",
-        cloudResume: "Запуск",
-        cloudCanvasAria:
-          "Интерактивная 3D-сфера иконок технологий: Python, TypeScript, JavaScript, HTML5, CSS3, FastAPI, Django, React, Angular, Tailwind CSS, Vite, pandas, NumPy, scikit-learn, Jupyter, Git, GitHub, Docker, Vitest",
-        cloudHint: "Наведите курсор или потяните для вращения",
-        cloudReducedMotion: "Режим снижения движения — потяните для осмотра",
-        skillsHeading: "Технические навыки",
-        skillsNote: "Структурированный перечень навыков, соответствующий интерактивной сфере выше.",
-        skillsAria: "Технические навыки по категориям"
+        tagline: "Создаю ML-модели и веб-продукты на реальных данных.",
+        sub: "Информационные системы (3-й курс), КБТУ · Алматы",
+        angle:
+          "Провожу проекты от сбора и очистки данных до оценки моделей, backend API и понятного интерфейса.",
+        ctaCareerLens: "Смотреть CareerLens",
+        ctaGithub: "GitHub",
+        ctaContact: "Контакты"
+      },
+      about: {
+        heading: "О себе",
+        title: "Разработка ПО и прикладной анализ данных",
+        p1:
+          "Работаю на стыке разработки и анализа данных. Мне нравятся прикладные задачи с измеримым ответом, например оценка IT-зарплат на рынке Казахстана и определение наиболее значимых технических навыков.",
+        p2:
+          "Сейчас фокусируюсь на оценке ML-моделей, NLP и fullstack-разработке. Ищу стажировку, первую инженерную позицию или прикладные ML-проекты в команде, где ценят аккуратную работу с данными."
+      },
+      cli: {
+        title: "aldair@kbtu:~ (терминал)",
+        chipsAria: "Быстрые команды терминала",
+        inputLabel: "Введите команду терминала",
+        run: "Пуск",
+        outWhoami: "Сабырханов Алдаир | КБТУ, Информационные системы (3-й курс), Алматы.\nФокус: ML-моделирование, NLP и fullstack веб-приложения.",
+        outStack: "ML/Data: Python, pandas, NumPy, scikit-learn, Jupyter, NLP, 5-fold CV\nWeb/Ops: FastAPI, Django/DRF, React, Angular, TypeScript, Docker, Git",
+        outProjects: "01 CareerLens (1\u00A0176 IT-вакансий КЗ, 5-fold CV, FastAPI + React)\n02 Проекты по Data Science (скоринг, t-тесты, EDA)\n03 FindIt (командное бюро находок, Angular + Django DRF)\n04 Smart Campus Room Checker (React, TypeScript, Vitest)",
+        outPlans: "Развиваться в Data Science и ML-инженерии; получить практический опыт на стажировках и реальных проектах.",
+        outHelp: "Доступные команды: whoami, stack, projects, plans, help, clear",
+        outUnknown: "Неизвестная команда «{cmd}». Введите «help» для списка команд."
+      },
+      metrics: {
+        aria: "Подтверждённые параметры CareerLens",
+        m1Label: "Реальных IT-вакансий КЗ",
+        m2Label: "Моделей в 5-fold CV",
+        m3Label: "Доля вакансий с зарплатой"
       },
       skills: {
-        languages: "Языки",
-        backend: "Бэкенд",
-        frontend: "Фронтенд",
-        dataml: "Data / ML",
-        cv: "кросс-валидация",
-        tools: "Инструменты"
+        eyebrow: "Технический стек",
+        heading: "Интерактивная карта навыков",
+        deck:
+          "Навыки сгруппированы по направлениям и привязаны к реальным проектам. Наведите или нажмите на точку, чтобы увидеть, где инструмент применялся, либо выберите группу для подсветки проектов ниже.",
+        canvasCaption: "Группировка по направлениям и проектам · потяните для смещения",
+        canvasAria:
+          "Интерактивная карта навыков по группам: ML и Данные, Прикладной ML / NLP, Бэкенд и Ops, Фронтенд",
+        resetView: "Сбросить вид",
+        clustersLabel: "Группы навыков",
+        clusterGroupAria: "Фильтр групп навыков",
+        clusterAll: "Все направления",
+        clusterMl: "ML и Данные",
+        clusterAi: "Прикладной ML / NLP",
+        clusterBackend: "Бэкенд и Ops",
+        clusterFrontend: "Фронтенд",
+        selectionHint: "Все проекты показаны полностью. Выберите группу, чтобы выделить подходящие проекты.",
+        selectedClusterMsg: "Выделены проекты с группой «{cluster}» (совпадений: {count}).",
+        plainAria: "Структурированный список навыков",
+        mlList:
+          "Python, pandas, NumPy, scikit-learn, Jupyter, кросс-валидация, feature engineering, NLP, проверка гипотез",
+        aiList:
+          "NLP-извлечение навыков в CareerLens, ML-пайплайны на Python / scikit-learn / FastAPI, Google Machine Learning Crash Course (в процессе)",
+        backendList: "FastAPI, Django / DRF, REST API, JWT, Docker, Git",
+        frontendList: "TypeScript, JavaScript, HTML/CSS, React, Angular, Tailwind CSS, Vite, Vitest",
+        proofCareerLens: "CareerLens",
+        proofDs: "Проекты по Data Science (скоринг, t-тесты, EDA)",
+        proofFindIt: "FindIt",
+        proofCampus: "Smart Campus Room Checker",
+        proofGoogleMl: "Google Machine Learning Crash Course (в процессе)"
+      },
+      careerlens: {
+        kicker: "Главный кейс",
+        title: "CareerLens: Аналитика IT-карьеры в Казахстане",
+        subtitle:
+          "Прогноз зарплаты, NLP-извлечение навыков и карьерные отчёты на основе реальных вакансий Казахстана.",
+        repoCta: "Репозиторий GitHub",
+        qKey: "01 · Вопрос",
+        qVal:
+          "Какая рыночная зарплата реалистична для IT-специалиста в Казахстане и какие недостающие навыки влияют на неё сильнее всего?",
+        dataKey: "02 · Данные",
+        dataVal:
+          "1\u00A0176 реальных IT-вакансий Казахстана, около 31% содержат указанную зарплату. Технологические признаки извлечены из текстов вакансий с помощью NLP без синтетических строк зарплат.",
+        approachKey: "03 · Подход",
+        approachVal:
+          "Сравнил 5 моделей через 5-fold кросс-валидацию: baseline, Ridge, Random Forest, Extra Trees и Gradient Boosting, в сочетании с NLP-извлечением навыков из описаний вакансий.",
+        productKey: "04 · Продукт",
+        productVal:
+          "Веб-приложение с прогнозом зарплаты и карьерными отчётами, собранное на бэкенде FastAPI, фронтенде React и Docker.",
+        resultsKey: "05 · Результаты",
+        resultsVal:
+          "5 моделей (Baseline, Ridge, Random Forest, Extra Trees, Gradient Boosting) последовательно оценены через 5-fold кросс-валидацию на 1\u00A0176 реальных вакансиях.",
+        limitsKey: "06 · Ограничения",
+        limitsVal:
+          "Только ~31% вакансий раскрывают зарплату, что создаёт смещение выборки. Оценки показывают рыночные ассоциации, а не причинное доказательство.",
+        stackKey: "07 · Стек"
+      },
+      pipeline: {
+        heading: "Интерактивный ML-пайплайн",
+        hint: "Нажмите или наведите на этап для деталей",
+        groupAria: "Этапы ML-пайплайна CareerLens",
+        s0Title: "1\u00A0176 IT-вакансий КЗ",
+        s0Sub: "Сбор данных",
+        s0Detail: "Собрано 1\u00A0176 реальных IT-вакансий Казахстана с названиями должностей, описаниями и требованиями.",
+        s1Title: "Очистка и ~31% фильтр зарплат",
+        s1Sub: "Без синтетики",
+        s1Detail: "Очищены записи вакансий и выделены ~31% с раскрытой зарплатой; смещение выборки зафиксировано без генерации синтетических строк.",
+        s2Title: "NLP-извлечение навыков",
+        s2Sub: "Матрица признаков",
+        s2Detail: "С помощью NLP из свободного текста вакансий извлечены структурированные технические навыки для моделирования и анализа пробелов.",
+        s3Title: "5-Fold CV (5 моделей)",
+        s3Sub: "Baseline · Ridge · RF · ET · GBDT",
+        s3Detail: "Проведено единое сравнение 5 моделей через 5-fold кросс-валидацию: Baseline, Ridge, Random Forest, Extra Trees и Gradient Boosting.",
+        s4Title: "Отчёт FastAPI + React",
+        s4Sub: "Продукт в Docker",
+        s4Detail: "Прогноз зарплаты и карьерный отчёт оформлены в виде FastAPI бэкенда и React фронтенда, упакованных в Docker."
+      },
+      otherProjects: {
+        heading: "Другие проекты",
+        allVisible: "Показаны все 4 проекта",
+        filteredStatus: "Выделено {count} из 4 проектов ({cluster})",
+        p1Title: "Проекты по Data Science",
+        p1Desc:
+          "Эксперименты на реальных датасетах: кредитный скоринг, статистический анализ и проверка гипотез (t-тесты), EDA.",
+        p2Desc:
+          "Командное fullstack-приложение бюро находок: публикации с фото, поиск и фильтры, заявки, подтверждение и отметка возврата владельцем, JWT-авторизация.",
+        p3Desc:
+          "Сервис проверки доступности и валидации бронирования кампусных аудиторий по вместимости и оборудованию с защитой от прошлых дат, пересечений и слотов свыше 120 минут, покрытый unit-тестами."
       },
       education: {
-        index: "02 / ОБРАЗОВАНИЕ",
+        eyebrow: "Академическая база",
         title: "Образование",
         kbtuBadge: "Университет · 3-й курс",
-        kbtuCity: "Алматы",
         kbtuName: "Казахстанско-Британский технический университет (КБТУ)",
-        kbtuMajor: "Специальность: Информационные системы",
-        kbtuDesc:
-          "Бакалавриат с упором на основы программной инженерии, системы баз данных, компьютерные сети, алгоритмы и fullstack веб-разработку.",
-        schoolBadge: "Среднее образование",
-        schoolCity: "Алматы",
+        kbtuLocation: "Алматы",
+        kbtuDegree: "КБТУ · Информационные системы (3-й курс)",
         schoolName: "Лицей № 178, Алматы",
-        schoolSub: "Предыдущее учебное заведение",
-        schoolDesc:
-          "Завершил обучение в лицее до поступления на программу «Информационные системы» в КБТУ."
+        schoolLabel: "Среднее образование",
+        schoolDesc: "Предыдущая школа до поступления в КБТУ."
       },
       subjects: {
-        index: "03 / ДИСЦИПЛИНЫ",
-        title: "Пройденные университетские дисциплины",
-        count: "8 курсов",
+        title: "Пройденные дисциплины",
+        count: "8 курсов КБТУ",
         s1Title: "Алгоритмы и структуры данных",
-        s1Detail: "C++ — базовые структуры данных, алгоритмические задачи и оценка сложности.",
+        s1Detail: "C++",
         s2Title: "Объектно-ориентированное программирование",
-        s2Detail: "Java — проектирование классов, инкапсуляция, наследование, полиморфизм и модульность.",
+        s2Detail: "Java",
         s3Title: "Архитектура компьютеров",
-        s3Detail: "Организация ЭВМ, выполнение инструкций, иерархия памяти и низкоуровневые принципы работы систем.",
+        s3Detail: "Организация ЭВМ и иерархия памяти",
         s4Title: "Компьютерные сети",
-        s4Detail: "Сетевые уровни, основы TCP/IP, маршрутизация и клиент-серверное взаимодействие.",
+        s4Detail: "TCP/IP, маршрутизация и сетевые протоколы",
         s5Title: "Системы баз данных",
-        s5Detail: "PostgreSQL — реляционное моделирование, нормализация, SQL-запросы и проектирование схем.",
+        s5Detail: "PostgreSQL, реляционное проектирование и SQL",
         s6Title: "Веб-разработка",
-        s6Detail: "Angular, React, Django и Django REST Framework — клиентская часть и разработка REST API.",
+        s6Detail: "Angular, React, Django, Django REST Framework",
         s7Title: "Программная инженерия",
-        s7Detail: "Сбор требований, архитектура, документация, тестирование и системная поставка решений.",
+        s7Detail: "Требования, архитектура, тестирование и поэтапная сдача",
         s8Title: "Основы кибербезопасности",
-        s8Detail: "Базовые принципы информационной безопасности и начальный практический опыт с Metasploit, Wireshark и Sguil."
+        s8Detail: "Базовое знакомство с Metasploit, Wireshark и Sguil"
       },
       activities: {
-        index: "04 / АКТИВНОСТИ",
-        title: "Достижения, самообучение и хобби",
-        learningHeading: "Курсы и сертификаты",
+        eyebrow: "Обучение и вне учёбы",
+        title: "Активности и Сейчас",
+        nowHeading: "Сейчас",
+        nowTitle: "Текущий фокус",
+        nowDate: "Декабрь 2026",
+        nowBody:
+          "Прохожу Google Machine Learning Crash Course, дорабатываю оценку моделей и NLP-извлечение признаков в CareerLens, подаюсь на стажировки по ML и fullstack.",
+        certLabel: "Завершено",
+        courseLabel: "Самообучение",
         nfactorialTitle: "nFactorial Data Science",
         nfactorialBadge: "Gold Certificate",
-        nfactorialDesc:
-          "Завершил интенсивную программу по Data Science (анализ данных на Python, моделирование и практические ML-пайплайны) с получением Gold Certificate.",
+        nfactorialDesc: "Завершил курс nFactorial Data Science с Gold Certificate.",
         googleTitle: "Google Machine Learning Crash Course",
         googleBadge: "В процессе",
-        googleDesc:
-          "Самостоятельно прохожу онлайн-курсы в свободное время для углубления практических знаний и интуиции в машинном обучении.",
-        hobbiesHeading: "Спорт и увлечения",
-        gymTitle: "Тренажёрный зал и силовые тренировки",
-        gymDesc: "Регулярные силовые тренировки для дисциплины, концентрации и физической выносливости.",
-        footballTitle: "Футбол с друзьями",
-        footballDesc: "Командные матчи с друзьями, поддерживающие командное взаимодействие и активность.",
-        swimmingTitle: "Плавание",
-        swimmingDesc: "Кардио и восстановление, помогающие сохранять устойчивый ритм учёбы и разработки."
-      },
-      projects: {
-        index: "05 / ПРОЕКТЫ",
-        title: "Избранные проекты",
-        moreGithub: "github.com/Sbrld",
-        p1Type: "ML-платформа · Fullstack",
-        p1Desc:
-          "ML-платформа карьерной IT-аналитики в Казахстане: прогноз зарплат и аналитический отчёт на основе 1 176 реальных вакансий. Сравнение 5 моделей через 5-fold кросс-валидацию (Ridge, Random Forest, Extra Trees, Gradient Boosting, baseline) и NLP-извлечение навыков.",
-        p1Note:
-          "Прозрачность методологии: явно указана доля раскрытия зарплат ~31% в исходном датасете вакансий без домысливания скрытых вилок.",
-        p2Type: "Командный проект · Fullstack",
-        p2Desc:
-          "Командное fullstack веб-приложение бюро находок: публикация потерянных и найденных вещей с фото, поиск и фильтрация, сценарий подачи заявок, подтверждение/отклонение владельцем, отметка возврата и JWT-аутентификация.",
-        p3Type: "Веб-приложение · Unit-тесты",
-        p3Desc:
-          "Сервис проверки доступности и валидации бронирования кампусных аудиторий: фильтрация по вместимости и оборудованию, запрет бронирования в прошлом, длительностью свыше 120 минут и с пересечением слотов; покрыт модульными тестами.",
-        p4Type: "Data Science · Эксперименты",
-        p4Title: "Проекты по Data Science",
-        p4Desc:
-          "Практические эксперименты на реальных датасетах: кредитный скоринг, статистический анализ и проверка гипотез (t-тесты), разведочный анализ данных (EDA)."
+        googleDesc: "Прохожу онлайн-курсы по ML в свободное время параллельно с учёбой.",
+        sportsTitle: "Спорт и хобби",
+        sportsMeta: "Вне экрана",
+        sportsDesc: "Тренажёрный зал и силовые тренировки, футбол с друзьями и плавание."
       },
       plans: {
-        index: "06 / ПЛАНЫ",
-        title: "Планы на будущее",
-        item1Title: "Развитие в Data Science и ML-инженерии",
-        item1Desc:
-          "Углублять знания в статистическом анализе, классическом ML, NLP и валидации моделей, параллельно завершая текущие курсы, включая Google Machine Learning Crash Course.",
-        item2Title: "Практический опыт через стажировки и реальные проекты",
-        item2Desc:
-          "Присоединиться к инженерной или data-команде на стажировку либо первую позицию, чтобы создавать надёжные backend API, понятные интерфейсы и решения на основе данных."
+        eyebrow: "Направление",
+        title: "Планы",
+        stage1: "Фокус",
+        stage2: "Следующий шаг",
+        item1Title: "Развиваться в Data Science",
+        item1Desc: "Укреплять навыки статистического анализа, кросс-валидации, NLP и ML-инженерии.",
+        item2Title: "Получить практический опыт",
+        item2Desc: "Работать над реальными ML и fullstack задачами на стажировках и в инженерных командах."
       },
       contact: {
-        index: "07 / КОНТАКТЫ",
+        eyebrow: "Связаться",
         title: "Контакты",
-        channelHeading: "Публичный канал связи",
-        channelIntro:
-          "Открыт к стажировкам, начальным позициям в ML/fullstack и совместным техническим проектам. Посмотреть мой код и связаться можно через GitHub.",
+        channelsHeading: "Публичные ссылки",
+        fastest: "Свяжитесь со мной через GitHub или подготовьте проверенный черновик сообщения ниже.",
+        careerlensKey: "CareerLens",
         omittedNote:
-          "В целях конфиденциальности личный номер телефона, домашний адрес и учебные оценки намеренно не публикуются на этом сайте.",
-        formHeading: "Черновик сообщения (локальная проверка)",
+          "Личный номер телефона, домашний адрес, личный email и учебные оценки намеренно не публикуются на этом сайте.",
+        formHeading: "Написать сообщение",
         formIntro:
           "Этот статический сайт проверяет поля формы локально в браузере и формирует готовый черновик для копирования, не отправляя и не сохраняя данные на сервере.",
         nameLabel: "Имя",
-        namePlaceholder: "Ваше имя",
         emailLabel: "Электронная почта",
-        emailPlaceholder: "you@example.com",
         messageLabel: "Сообщение",
-        messagePlaceholder: "Расскажите о стажировке, вакансии или проекте (минимум 10 символов)...",
         submitBtn: "Проверить и подготовить черновик",
         copyBtn: "Скопировать черновик",
         copiedBtn: "Скопировано в буфер",
-        openGithub: "Открыть GitHub",
+        draftCopiedToast: "Черновик сообщения скопирован в буфер обмена.",
+        openGithub: "Открыть GitHub ↗",
+        formStatusInvalid: "Пожалуйста, исправьте выделенные ошибки в форме.",
         errNameRequired: "Пожалуйста, укажите ваше имя.",
         errNameShort: "Имя должно содержать не менее 2 символов.",
+        errNameLong: "Имя должно содержать не более 80 символов.",
         errEmailRequired: "Пожалуйста, укажите адрес электронной почты.",
         errEmailInvalid: "Введите корректный адрес электронной почты (например, name@example.com).",
+        errEmailLong: "Адрес электронной почты должен содержать не более 254 символов.",
         errMessageRequired: "Пожалуйста, введите текст сообщения.",
         errMessageShort: "Сообщение должно содержать не менее 10 символов.",
+        errMessageLong: "Сообщение должно содержать не более 2\u00A0000 символов.",
         resultTitle: "Черновик проверен локально в браузере",
         resultNote:
           "Данные не отправлялись на сервер. Скопируйте подготовленный текст ниже и свяжитесь через GitHub.",
         draftFrom: "От кого",
-        draftEmail: "Email",
+        draftEmail: "Электронная почта",
         draftMessage: "Сообщение"
       },
       privacy: {
-        index: "08 / ПРИВАТНОСТЬ",
+        eyebrow: "Гигиена данных",
         title: "Конфиденциальность и данные",
+        card1Title: "Исключённые данные",
+        card2Title: "Хранилище браузера",
+        card3Title: "Локальная форма",
+        card4Title: "HTTPS-ресурсы",
         summary:
           "Это публичное статическое учебное портфолио без авторизации, без серверной базы данных, без систем аналитики и без отслеживающих файлов cookie.",
         item1:
-          "Непубликуемые данные: личный номер телефона, домашний адрес, ИИН, личная почта, неопубликованные оценки/GPA и личные контакты участников командных проектов намеренно исключены.",
+          "Непубликуемые данные: личный номер телефона, домашний адрес, ИИН, личная почта, неопубликованные оценки и личные контакты участников командных проектов намеренно исключены.",
         item2:
-          "Хранилище браузера: localStorage используется исключительно для запоминания выбранного языка интерфейса (kk, ru или en) под одним ключом (\"portfolio_lang\").",
+          "Хранилище браузера: localStorage используется исключительно для запоминания выбранного языка интерфейса (kk, ru или en) и светлой/тёмной темы (\"portfolio_lang\" и \"portfolio_theme\").",
         item3:
           "Форма обратной связи: вся валидация выполняется локально в вашем браузере; введённый текст никуда не передаётся и не хранится на сервере.",
         item4:
-          "Внешние HTTPS-ресурсы: шрифты (Google Fonts) и иконки технологий (Simple Icons) загружаются только по HTTPS и задокументированы в LICENSES.md."
+          "Внешние HTTPS-ресурсы: шрифты (Google Fonts) загружаются только по HTTPS и задокументированы в LICENSES.md."
       },
       footer: {
-        copy: "Сабырханов Алдаир · КБТУ, Информационные системы",
+        copy: "Сабырханов Алдаир · Алматы",
+        updatedLabel: "Обновлено:",
+        updatedDate: "Декабрь 2026",
         repo: "Репозиторий",
-        top: "Наверх"
+        top: "Наверх ↑"
+      },
+      cmd: {
+        trigger: "Команды",
+        openAria: "Открыть палитру команд",
+        searchLabel: "Поиск команд и разделов",
+        esc: "Esc",
+        listAria: "Результаты палитры команд",
+        hintKeys: "↑↓ выбор · Enter выполнить · Esc закрыть",
+        noMatches: "Совпадений не найдено.",
+        catNav: "Переход",
+        catAction: "Действие",
+        catPref: "Настройки",
+        actIntro: "Перейти: Обзор и О себе",
+        actSkills: "Перейти: Интерактивная карта навыков",
+        actCareerLens: "Перейти: Кейс CareerLens",
+        actEducation: "Перейти: Образование",
+        actSubjects: "Перейти: Пройденные дисциплины",
+        actActivities: "Перейти: Активности и Сейчас",
+        actPlans: "Перейти: Планы",
+        actContact: "Перейти: Контакты",
+        actPrivacy: "Перейти: Приватность",
+        actGithub: "Открыть GitHub",
+        actCareerLensRepo: "Открыть репозиторий CareerLens",
+        actTheme: "Переключить Тёмную / Бумажную тему",
+        actLangEn: "Язык: English (EN)",
+        actLangRu: "Язык: Русский (RU)",
+        actLangKk: "Язык: Қазақша (KZ)"
       }
     },
 
     kk: {
       meta: {
-        title: "Сабырханов Алдаир — Ақпараттық жүйелер, Fullstack және ML",
+        title: "Сабырханов Алдаир | ML және Fullstack портфолио",
         description:
-          "ҚБТУ-дың «Ақпараттық жүйелер» мамандығының 3-курс студенті Сабырханов Алдаирдың fullstack әзірлеу және Data Science / ML бағытындағы жеке портфолиосы."
+          "ҚБТУ «Ақпараттық жүйелер» 3-курс студенті Сабырханов Алдаирдың жеке портфолиосы (Алматы). Нақты деректерден ML-модельдер мен веб-өнімдер жасау, соның ішінде CareerLens."
       },
       a11y: {
         skip: "Негізгі мазмұнға өту",
-        home: "Сабырханов Алдаир — Басты бет",
+        home: "Сабырханов Алдаир, Басты бет",
         primaryNav: "Негізгі навигация",
         mobileNav: "Мобильді навигация",
         langGroup: "Тілді таңдау",
         toggleMenu: "Навигация мәзірін ашу немесе жабу"
       },
+      theme: {
+        switchToLight: "Жарық «қағаз» тақырыпқа ауыстыру",
+        switchToDark: "Қараңғы тақырыпқа ауыстыру"
+      },
       header: {
-        brand: "Сабырханов Алдаир"
+        brand: "Сабырханов Алдаир",
+        brandMeta: "ҚБТУ · ML/DS"
       },
       nav: {
-        intro: "Өзім туралы",
+        intro: "Шолу",
+        projects: "CareerLens",
+        skills: "Дағдылар",
         education: "Білім",
         subjects: "Пәндер",
-        activities: "Белсенділік",
-        projects: "Жобалар",
-        plans: "Жоспарлар",
+        activities: "Қазір",
+        plans: "Жоспар",
         contact: "Байланыс",
         privacy: "Құпиялық"
       },
-      intro: {
-        index: "01 / ӨЗІМ ТУРАЛЫ",
+      hero: {
+        status: "DS, ML және fullstack тағылымдамаларына ашық (Алматы немесе қашықтан)",
+        fieldCaption: "L(θ) · градиенттік түсу өрісі",
         name: "Сабырханов Алдаир",
-        subtitle: "Ақпараттық жүйелер (3-курс), ҚБТУ — Алматы",
-        bioPrimary:
-          "Мен бағдарламалық қамтамасыз етуді әзірлеу мен деректерді талдаудың тоғысында жұмыс істеймін: деректерді жинау мен тазалаудан бастап бэкенд, API және қолданушы интерфейсіне дейін нақты сұрақтарға жауап беретін веб-қосымшалар мен ML-модельдер жасаймын.",
-        bioSecondary:
-          "Қазіргі уақытта Machine Learning және fullstack әзірлеу бағыттары бойынша тағылымдама, алғашқы жұмыс орнын немесе қызықты практикалық жобалар іздеп жүрмін.",
-        ctaProjects: "Жобаларды көру",
-        ctaGithub: "GitHub профилі",
-        ctaContact: "Байланысу",
-        cloudAria: "Интерактивті 3D технологиялар сферасы",
-        cloudTitle: "3D ТЕХНОЛОГИЯ СФЕРАСЫ",
-        cloudPause: "Кідірту",
-        cloudResume: "Жалғастыру",
-        cloudCanvasAria:
-          "Интерактивті 3D технология белгішелерінің сферасы: Python, TypeScript, JavaScript, HTML5, CSS3, FastAPI, Django, React, Angular, Tailwind CSS, Vite, pandas, NumPy, scikit-learn, Jupyter, Git, GitHub, Docker, Vitest",
-        cloudHint: "Айналдыру үшін меңзерді апарыңыз немесе сүйреңіз",
-        cloudReducedMotion: "Қозғалысты шектеу режимі — қарау үшін сүйреңіз",
-        skillsHeading: "Техникалық дағдылар",
-        skillsNote: "Жоғарыдағы интерактивті сфераға сәйкес дағдылардың құрылымдалған тізімі.",
-        skillsAria: "Санаттар бойынша техникалық дағдылар"
+        tagline: "Нақты деректерден ML-модельдер мен веб-өнімдер жасаймын.",
+        sub: "Ақпараттық жүйелер (3-курс), ҚБТУ · Алматы",
+        angle:
+          "Жобаларды деректерді жинау мен тазалаудан бастап модельді бағалау, backend API және таза интерфейс деңгейіне дейін жеткіземін.",
+        ctaCareerLens: "CareerLens-ті көру",
+        ctaGithub: "GitHub",
+        ctaContact: "Байланыс"
+      },
+      about: {
+        heading: "Өзім туралы",
+        title: "Бағдарламалық әзірлеу мен деректер талдауының тоғысы",
+        p1:
+          "Мен бағдарламалық әзірлеу мен деректерді талдаудың тоғысында жұмыс істеймін. Нақты өлшенетін жауабы бар есептерді ұнатамын, мысалы Қазақстан IT-нарығындағы жалақыны бағалау және маңызды техникалық дағдыларды анықтау.",
+        p2:
+          "Қазір ML модельдерін бағалау, NLP және fullstack әзірлеуге назар аударып жүрмін. Нақты деректермен сапалы жұмыс істейтін командада тағылымдама, алғашқы рөл немесе қолданбалы ML жобаларын іздеймін."
+      },
+      cli: {
+        title: "aldair@kbtu:~ (терминал)",
+        chipsAria: "Жылдам терминал пәрмендері",
+        inputLabel: "Терминал пәрменін енгізіңіз",
+        run: "Іске қосу",
+        outWhoami: "Сабырханов Алдаир | ҚБТУ, Ақпараттық жүйелер (3-курс), Алматы.\nБағыт: ML модельдеу, NLP және fullstack веб-қосымшалар.",
+        outStack: "ML/Data: Python, pandas, NumPy, scikit-learn, Jupyter, NLP, 5-fold CV\nWeb/Ops: FastAPI, Django/DRF, React, Angular, TypeScript, Docker, Git",
+        outProjects: "01 CareerLens (1\u00A0176 ҚР IT-вакансиясы, 5-fold CV, FastAPI + React)\n02 Data Science жобалары (скоринг, t-тесттер, EDA)\n03 FindIt (командалық веб-қосымша, Angular + Django DRF)\n04 Smart Campus Room Checker (React, TypeScript, Vitest)",
+        outPlans: "Data Science және ML-инженерияда даму; тағылымдамалар мен нақты жобалар арқылы тәжірибе жинау.",
+        outHelp: "Қолжетімді пәрмендер: whoami, stack, projects, plans, help, clear",
+        outUnknown: "Белгісіз пәрмен «{cmd}». Тізімді көру үшін «help» жазыңыз."
+      },
+      metrics: {
+        aria: "CareerLens-тің расталған көрсеткіштері",
+        m1Label: "Нақты ҚР IT-вакансиясы",
+        m2Label: "5-fold CV-дегі модельдер",
+        m3Label: "Жалақысы ашық үлесі"
       },
       skills: {
-        languages: "Тілдер",
-        backend: "Бэкенд",
-        frontend: "Фронтенд",
-        dataml: "Data / ML",
-        cv: "кросс-валидация",
-        tools: "Құралдар"
+        eyebrow: "Техникалық стек",
+        heading: "Интерактивті дағдылар картасы",
+        deck:
+          "Дағдылар бағыт бойынша топталып, қолданылған жобалармен байланыстырылған. Қайда қолданылғанын көру үшін нүктеге апарыңыз немесе түртіңіз, не сәйкес жобаларды ерекшелеу үшін топты таңдаңыз.",
+        canvasCaption: "Бағыт пен жоба қолданысы бойынша · жылжыту үшін сүйреңіз",
+        canvasAria:
+          "ML және Деректер, Қолданбалы ML / NLP, Бэкенд және Ops, Фронтенд топтарына бөлінген дағдылар картасы",
+        resetView: "Бастапқы күй",
+        clustersLabel: "Дағды топтары",
+        clusterGroupAria: "Дағды топтарының сүзгісі",
+        clusterAll: "Барлық бағыттар",
+        clusterMl: "ML және Деректер",
+        clusterAi: "Қолданбалы ML / NLP",
+        clusterBackend: "Бэкенд және Ops",
+        clusterFrontend: "Фронтенд",
+        selectionHint: "Барлық жобалар толық көрінеді. Сәйкес жобаларды ерекшелеу үшін топты таңдаңыз.",
+        selectedClusterMsg: "«{cluster}» тобы қолданылған жобалар ерекшеленді (сәйкестік: {count}).",
+        plainAria: "Дағдылардың құрылымдалған тізімі",
+        mlList:
+          "Python, pandas, NumPy, scikit-learn, Jupyter, кросс-валидация, feature engineering, NLP, гипотезаларды тексеру",
+        aiList:
+          "CareerLens-тегі NLP дағды алуы, Python / scikit-learn / FastAPI ML пайплайндары, Google Machine Learning Crash Course (оқылуда)",
+        backendList: "FastAPI, Django / DRF, REST API, JWT, Docker, Git",
+        frontendList: "TypeScript, JavaScript, HTML/CSS, React, Angular, Tailwind CSS, Vite, Vitest",
+        proofCareerLens: "CareerLens",
+        proofDs: "Data Science жобалары (скоринг, t-тесттер, EDA)",
+        proofFindIt: "FindIt",
+        proofCampus: "Smart Campus Room Checker",
+        proofGoogleMl: "Google Machine Learning Crash Course (оқылуда)"
+      },
+      careerlens: {
+        kicker: "Басты кейс",
+        title: "CareerLens: Қазақстандағы IT-мансап аналитикасы",
+        subtitle:
+          "Қазақстанның нақты вакансиялары негізінде жалақыны болжау, NLP арқылы дағды алу және мансаптық есептер.",
+        repoCta: "GitHub репозиторийі",
+        qKey: "01 · Сұрақ",
+        qVal:
+          "Қазақстандағы IT-маман үшін нарықтық жалақы қанша және жетіспейтін қай дағдылар ең көп әсер етеді?",
+        dataKey: "02 · Деректер",
+        dataVal:
+          "Қазақстандағы 1\u00A0176 нақты IT-вакансия, шамамен 31%-ында жалақы көрсетілген. Технологиялық белгілер вакансия мәтінінен NLP көмегімен алынды, синтетикалық жалақы жолдары жоқ.",
+        approachKey: "03 · Тәсіл",
+        approachVal:
+          "5-fold кросс-валидация арқылы 5 модель салыстырылды: baseline, Ridge, Random Forest, Extra Trees және Gradient Boosting, вакансия сипаттамаларынан NLP арқылы дағды алумен бірге.",
+        productKey: "04 · Өнім",
+        productVal:
+          "Жалақы болжамы мен мансаптық есеп беретін FastAPI бэкенді, React фронтенді және Docker-ге оралған веб-қосымша.",
+        resultsKey: "05 · Нәтижелер",
+        resultsVal:
+          "5 модель (Baseline, Ridge, Random Forest, Extra Trees, Gradient Boosting) 1\u00A0176 нақты вакансия бойынша 5-fold кросс-валидация арқылы бірыңғай бағаланды.",
+        limitsKey: "06 · Шектеулер",
+        limitsVal:
+          "Вакансиялардың тек ~31%-ы жалақыны көрсетеді, бұл іріктеу ауытқуын туғызады. Бағалар себеп-салдар дәлелін емес, нарықтық байланысты білдіреді.",
+        stackKey: "07 · Стек"
+      },
+      pipeline: {
+        heading: "Интерактивті ML-пайплайн",
+        hint: "Толығырақ көру үшін кезеңді басыңыз немесе апарыңыз",
+        groupAria: "CareerLens ML-пайплайн кезеңдері",
+        s0Title: "1\u00A0176 ҚР IT-вакансиясы",
+        s0Sub: "Дерек жинау",
+        s0Detail: "Қазақстанның IT-нарығынан лауазымдар, сипаттамалар мен талаптар қамтылған 1\u00A0176 нақты вакансия жиналды.",
+        s1Title: "Тазалау және ~31% жалақы сүзгісі",
+        s1Sub: "Синтетикасыз",
+        s1Detail: "Вакансия жазбалары тазаланып, жалақысы көрсетілген ~31% іріктелді; синтетикалық жолдар қосылмай, іріктеу ауытқуы ашық белгіленді.",
+        s2Title: "NLP дағды алу",
+        s2Sub: "Белгілер матрицасы",
+        s2Detail: "Еркін мәтіндегі вакансия сипаттамаларынан NLP арқылы модельдеу және олқылық талдауына арналған дағдылар алынды.",
+        s3Title: "5-Fold CV (5 модель)",
+        s3Sub: "Baseline · Ridge · RF · ET · GBDT",
+        s3Detail: "5-fold кросс-валидация арқылы 5 модель салыстырылды: Baseline, Ridge, Random Forest, Extra Trees және Gradient Boosting.",
+        s4Title: "FastAPI + React есебі",
+        s4Sub: "Docker өнімі",
+        s4Detail: "Жалақы болжамдары мен мансаптық есептер Docker-ге оралған FastAPI бэкенді мен React фронтенді арқылы ұсынылады."
+      },
+      otherProjects: {
+        heading: "Басқа жобалар",
+        allVisible: "Барлық 4 жоба көрсетілген",
+        filteredStatus: "4 жобаның {count}-еуі ерекшеленді ({cluster})",
+        p1Title: "Data Science жобалары",
+        p1Desc:
+          "Нақты деректер жиынындағы тәжірибелер: кредиттік скоринг, статистикалық талдау және гипотезаларды тексеру (t-тесттер), EDA.",
+        p2Desc:
+          "Жоғалған және табылған заттарға арналған командалық fullstack веб-қосымша: фото хабарландырулар, іздеу және сүзгілер, өтінімдер, иесінің мақұлдауы және қайтару мәртебесі, JWT аутентификация.",
+        p3Desc:
+          "Сыйымдылық пен жабдық бойынша сүзетін, өткен уақытты, қабаттасуды және 120 минуттан асатын броньдарды бұғаттайтын, unit-тесттермен тексерілген кампус аудитория валидаторы."
       },
       education: {
-        index: "02 / БІЛІМ",
+        eyebrow: "Академиялық негіз",
         title: "Білім",
         kbtuBadge: "Университет · 3-курс",
-        kbtuCity: "Алматы",
         kbtuName: "Қазақстан-Британ техникалық университеті (ҚБТУ)",
-        kbtuMajor: "Мамандық: Ақпараттық жүйелер",
-        kbtuDesc:
-          "Бағдарламалық инженерия негіздері, дерекқор жүйелері, компьютерлік желілер, алгоритмдер және fullstack веб-әзірлеуге бағытталған бакалавриат бағдарламасы.",
-        schoolBadge: "Орта білім",
-        schoolCity: "Алматы",
-        schoolName: "№ 178 мамандандырылған лицей, Алматы",
-        schoolSub: "Алдыңғы оқу орны",
-        schoolDesc:
-          "ҚБТУ-дың «Ақпараттық жүйелер» бағдарламасына түсер алдында лицейде орта білім алдым."
+        kbtuLocation: "Алматы",
+        kbtuDegree: "ҚБТУ · Ақпараттық жүйелер (3-курс)",
+        schoolName: "№ 178 лицей, Алматы",
+        schoolLabel: "Орта білім",
+        schoolDesc: "ҚБТУ-ға дейінгі мектеп."
       },
       subjects: {
-        index: "03 / ПӘНДЕР",
-        title: "Аяқталған университет пәндері",
-        count: "8 пән",
+        title: "Аяқталған пәндер",
+        count: "ҚБТУ-дағы 8 пән",
         s1Title: "Алгоритмдер және деректер құрылымы",
-        s1Detail: "C++ — негізгі деректер құрылымдары, алгоритмдік есептер және күрделілікті талдау.",
+        s1Detail: "C++",
         s2Title: "Объектіге бағытталған бағдарламалау",
-        s2Detail: "Java — кластарды жобалау, инкапсуляция, мұрагерлік, полиморфизм және модульдік архитектура.",
+        s2Detail: "Java",
         s3Title: "Компьютер архитектурасы",
-        s3Detail: "Аппараттық ұйымдастыру, нұсқауларды орындау, жад иерархиясы және төмен деңгейлі жүйе негіздері.",
+        s3Detail: "Аппараттық ұйымдастыру және жад иерархиясы",
         s4Title: "Компьютерлік желілер",
-        s4Detail: "Желі деңгейлері, TCP/IP негіздері, маршруттау және клиент-сервер өзара әрекеттестігі.",
+        s4Detail: "TCP/IP, маршруттау және желілік хаттамалар",
         s5Title: "Дерекқор жүйелері",
-        s5Detail: "PostgreSQL — реляциялық модельдеу, нормализация, SQL сұраныстары және схема жобалау.",
+        s5Detail: "PostgreSQL, реляциялық жобалау және SQL",
         s6Title: "Веб-әзірлеу",
-        s6Detail: "Angular, React, Django және Django REST Framework — клиенттік интерфейс және REST API әзірлеу.",
+        s6Detail: "Angular, React, Django, Django REST Framework",
         s7Title: "Бағдарламалық инженерия",
-        s7Detail: "Талаптарды талдау, архитектура, құжаттама, тестілеу және жүйелі жеткізу үдерісі.",
+        s7Detail: "Талаптар, архитектура, тестілеу және жеткізу",
         s8Title: "Киберқауіпсіздік негіздері",
-        s8Detail: "Ақпараттық қауіпсіздіктің базалық қағидалары және Metasploit, Wireshark, Sguil құралдарымен бастапқы таныстық."
+        s8Detail: "Metasploit, Wireshark және Sguil-мен бастапқы таныстық"
       },
       activities: {
-        index: "04 / БЕЛСЕНДІЛІК",
-        title: "Жетістіктер, оқу және қызығушылықтар",
-        learningHeading: "Курстар мен сертификаттар",
+        eyebrow: "Оқу және оқудан тыс",
+        title: "Белсенділік және Қазір",
+        nowHeading: "Қазір",
+        nowTitle: "Қазіргі бағыт",
+        nowDate: "2026 жылғы желтоқсан",
+        nowBody:
+          "Google Machine Learning Crash Course курсын оқып, CareerLens модель бағалауы мен NLP белгі алуын жетілдіріп, ML және fullstack тағылымдамаларына өтінім беріп жүрмін.",
+        certLabel: "Аяқталған",
+        courseLabel: "Өздігінен оқу",
         nfactorialTitle: "nFactorial Data Science",
         nfactorialBadge: "Gold Certificate",
-        nfactorialDesc:
-          "Python арқылы деректерді талдау, модельдеу және практикалық ML үдерістерін қамтыған қарқынды Data Science курсын Gold Certificate сертификатымен аяқтадым.",
+        nfactorialDesc: "nFactorial Data Science курсын Gold Certificate деңгейімен аяқтадым.",
         googleTitle: "Google Machine Learning Crash Course",
         googleBadge: "Оқылуда",
-        googleDesc:
-          "Бос уақытымда машиналық оқыту негіздерін тереңдету үшін осы курсты және басқа да техникалық онлайн-курстарды өз бетімше оқып жүрмін.",
-        hobbiesHeading: "Спорт және хобби",
-        gymTitle: "Жаттығу залы және күштік жаттығулар",
-        gymDesc: "Тәртіпті, зейінді және физикалық төзімділікті дамытуға арналған тұрақты жаттығулар.",
-        footballTitle: "Достармен футбол ойнау",
-        footballDesc: "Командалық өзара түсіністік пен белсенділікті сақтайтын тұрақты ойындар.",
-        swimmingTitle: "Жүзу",
-        swimmingDesc: "Оқу мен код жазу кезіндегі тепе-теңдікті сақтауға көмектесетін кардио және қалпына келу жаттығуы."
-      },
-      projects: {
-        index: "05 / ЖОБАЛАР",
-        title: "Таңдаулы жобалар",
-        moreGithub: "github.com/Sbrld",
-        p1Type: "ML-платформа · Fullstack",
-        p1Desc:
-          "Қазақстандағы IT-мансап аналитикасына арналған ML-платформа: 1 176 нақты вакансия негізінде жалақыны болжау және мансаптық есеп дайындау. 5-fold кросс-валидация арқылы 5 модельді салыстыру (Ridge, Random Forest, Extra Trees, Gradient Boosting, baseline) және NLP көмегімен дағдыларды анықтау.",
-        p1Note:
-          "Әдіснама ашықтығы: бастапқы вакансиялар жиынында жалақының ~31%-ы ғана көрсетілгені ашық баяндалады.",
-        p2Type: "Командалық жоба · Fullstack",
-        p2Desc:
-          "Жоғалған және табылған заттарға арналған командалық fullstack веб-қосымша: фотосуретпен хабарландыру жариялау, іздеу және сүзу, өтінім беру процесі, иесінің мақұлдауы/бас тартуы, қайтарылды деп белгілеу және JWT аутентификация.",
-        p3Type: "Веб-қосымша · Unit-тесттер",
-        p3Desc:
-          "Кампус аудиторияларының бос болуын тексеру және брондау валидаторы: сыйымдылығы мен жабдығы бойынша сүзу, өткен уақытқа, 120 минуттан ұзақ мерзімге және қабаттасатын уақытқа брондауды бұғаттау; unit-тесттермен қамтылған.",
-        p4Type: "Data Science · Тәжірибелер",
-        p4Title: "Data Science жобалары",
-        p4Desc:
-          "Нақты деректер жиынындағы практикалық тәжірибелер: кредиттік скоринг, статистикалық талдау және гипотезаларды тексеру (t-тесттер), деректерді барлау талдауы (EDA)."
+        googleDesc: "Университет оқуымен қатар бос уақытымда онлайн ML курстарын оқимын.",
+        sportsTitle: "Спорт және хобби",
+        sportsMeta: "Экраннан тыс",
+        sportsDesc: "Жаттығу залы мен күштік жаттығулар, достармен футбол және жүзу."
       },
       plans: {
-        index: "06 / ЖОСПАРЛАР",
-        title: "Алдағы жоспарлар",
-        item1Title: "Data Science және ML-инженерияда өсу",
-        item1Desc:
-          "Статистикалық талдау, классикалық ML, NLP және модельдерді бағалау бойынша білімімді тереңдетіп, Google Machine Learning Crash Course сияқты курстарды аяқтау.",
-        item2Title: "Тағылымдамалар мен нақты жобалар арқылы тәжірибе жинау",
-        item2Desc:
-          "Тағылымдама немесе алғашқы жұмыс арқылы инженерлік не деректер командасына қосылып, сенімді backend API, таза интерфейс және деректерге негізделген шешімдер жасау."
+        eyebrow: "Бағыт",
+        title: "Жоспарлар",
+        stage1: "Бағыт",
+        stage2: "Келесі қадам",
+        item1Title: "Data Science саласында өсу",
+        item1Desc: "Статистикалық талдау, кросс-валидация, NLP және ML-инженерия дағдыларын дамыту.",
+        item2Title: "Практикалық тәжірибе жинау",
+        item2Desc: "Тағылымдамалар мен инженерлік командалар арқылы нақты ML және fullstack жобаларында жұмыс істеу."
       },
       contact: {
-        index: "07 / БАЙЛАНЫС",
+        eyebrow: "Байланысу",
         title: "Байланыс",
-        channelHeading: "Ашық байланыс арнасы",
-        channelIntro:
-          "Тағылымдамаларға, ML/fullstack бағытындағы бастапқы рөлдерге және бірлескен техникалық жобаларға ашықпын. Кодымды қарап, GitHub арқылы байланыса аласыз.",
+        channelsHeading: "Ашық сілтемелер",
+        fastest: "GitHub арқылы байланысыңыз немесе төменде тексерілген хабарлама нобайын дайындаңыз.",
+        careerlensKey: "CareerLens",
         omittedNote:
-          "Құпиялық мақсатында жеке телефон нөмірі, үй мекенжайы және оқу бағалары бұл ашық сайтта әдейі жарияланбайды.",
-        formHeading: "Хабарлама жобасы (браузердегі тексеріс)",
+          "Жеке телефон нөмірі, үй мекенжайы, жеке email және оқу бағалары бұл ашық сайтта әдейі жарияланбайды.",
+        formHeading: "Хабарлама жазу",
         formIntro:
-          "Бұл статикалық сайт енгізілген деректерді браузерде жергілікті түрде тексереді және серверге жібермей не сақтамай-ақ көшіруге ыңғайлы мәтін дайындайды.",
+          "Бұл статикалық сайт енгізілген деректерді браузерде жергілікті түрде тексереді және серверге жібермей не сақтамай-ақ көшіруге ыңғайлы нобай дайындайды.",
         nameLabel: "Атыңыз",
-        namePlaceholder: "Аты-жөніңіз",
         emailLabel: "Электрондық пошта",
-        emailPlaceholder: "you@example.com",
         messageLabel: "Хабарлама",
-        messagePlaceholder: "Тағылымдама, рөл немесе жоба туралы жазыңыз (кемінде 10 таңба)...",
-        submitBtn: "Тексеру және жобаны дайындау",
-        copyBtn: "Хабарламаны көшіру",
+        submitBtn: "Тексеру және нобайды дайындау",
+        copyBtn: "Нобайды көшіру",
         copiedBtn: "Буферге көшірілді",
-        openGithub: "GitHub ашу",
+        draftCopiedToast: "Хабарлама нобайы буферге көшірілді.",
+        openGithub: "GitHub ашу ↗",
+        formStatusInvalid: "Формадағы белгіленген қателерді түзетіңіз.",
         errNameRequired: "Атыңызды енгізіңіз.",
         errNameShort: "Атыңыз кемінде 2 таңбадан тұруы керек.",
+        errNameLong: "Атыңыз 80 таңбадан аспауы керек.",
         errEmailRequired: "Электрондық пошта мекенжайын енгізіңіз.",
         errEmailInvalid: "Жарамды электрондық пошта енгізіңіз (мысалы, name@example.com).",
+        errEmailLong: "Электрондық пошта 254 таңбадан аспауы керек.",
         errMessageRequired: "Хабарлама мәтінін енгізіңіз.",
         errMessageShort: "Хабарлама кемінде 10 таңбадан тұруы керек.",
-        resultTitle: "Хабарлама жобасы браузерде сәтті тексерілді",
+        errMessageLong: "Хабарлама 2\u00A0000 таңбадан аспауы керек.",
+        resultTitle: "Хабарлама нобайы браузерде сәтті тексерілді",
         resultNote:
-          "Ешқандай дерек серверге жіберілген жоқ. Төмендегі дайын мәтінді көшіріп, GitHub арқылы хабарласыңыз.",
+          "Ешқандай дерек серверге жіберілген жоқ. Төмендегі дайын нобайды көшіріп, GitHub арқылы хабарласыңыз.",
         draftFrom: "Жіберуші",
-        draftEmail: "Email",
+        draftEmail: "Электрондық пошта",
         draftMessage: "Хабарлама"
       },
       privacy: {
-        index: "08 / ҚҰПИЯЛЫҚ",
+        eyebrow: "Дерек гигиенасы",
         title: "Құпиялық және деректер туралы",
+        card1Title: "Жарияланбайтын дерек",
+        card2Title: "Браузер жады",
+        card3Title: "Жергілікті форма",
+        card4Title: "HTTPS ресурстар",
         summary:
           "Бұл сайт — авторизациясы, серверлік дерекқоры, аналитика скрипттері және бақылау cookie файлдары жоқ ашық статикалық оқу портфолиосы.",
         item1:
-          "Жарияланбайтын жеке деректер: жеке телефон нөмірі, тұрғылықты мекенжай, ЖСН, жеке пошта, жарияланбаған бағалар/GPA және командалық жобалардағы әріптестердің жеке мәліметтері әдейі енгізілмеген.",
+          "Жарияланбайтын жеке деректер: жеке телефон нөмірі, тұрғылықты мекенжай, ЖСН, жеке пошта, жарияланбаған бағалар және командалық жобалардағы әріптестердің жеке мәліметтері әдейі енгізілмеген.",
         item2:
-          "Браузер жады: localStorage тек таңдалған интерфейс тілін (kk, ru немесе en) бір ғана кілтпен («portfolio_lang») сақтау үшін қолданылады.",
+          "Браузер жады: localStorage тек таңдалған интерфейс тілін (kk, ru немесе en) және жарық/қараңғы тақырып баптауын сақтау үшін қолданылады («portfolio_lang» және «portfolio_theme»).",
         item3:
           "Байланыс формасы: барлық тексеру браузер ішінде жергілікті орындалады; енгізілген мәтін серверге жіберілмейді және сақталмайды.",
         item4:
-          "Сыртқы HTTPS ресурстар: қаріптер (Google Fonts) мен технология белгішелері (Simple Icons) тек HTTPS арқылы жүктеледі және LICENSES.md файлында тіркелген."
+          "Сыртқы HTTPS ресурстар: қаріптер (Google Fonts) тек HTTPS арқылы жүктеледі және LICENSES.md файлында тіркелген."
       },
       footer: {
-        copy: "Сабырханов Алдаир · ҚБТУ, Ақпараттық жүйелер",
+        copy: "Сабырханов Алдаир · Алматы",
+        updatedLabel: "Жаңартылған:",
+        updatedDate: "2026 жылғы желтоқсан",
         repo: "Репозиторий",
-        top: "Жоғарыға"
+        top: "Жоғарыға ↑"
+      },
+      cmd: {
+        trigger: "Пәрмендер",
+        openAria: "Пәрмендер палитрасын ашу",
+        searchLabel: "Пәрмендер мен бөлімдерді іздеу",
+        esc: "Esc",
+        listAria: "Пәрмендер нәтижесі",
+        hintKeys: "↑↓ таңдау · Enter орындау · Esc жабу",
+        noMatches: "Сәйкес пәрмен табылмады.",
+        catNav: "Өту",
+        catAction: "Әрекет",
+        catPref: "Баптау",
+        actIntro: "Өту: Шолу және Өзім туралы",
+        actSkills: "Өту: Интерактивті дағдылар картасы",
+        actCareerLens: "Өту: CareerLens кейсі",
+        actEducation: "Өту: Білім",
+        actSubjects: "Өту: Аяқталған пәндер",
+        actActivities: "Өту: Белсенділік және Қазір",
+        actPlans: "Өту: Жоспарлар",
+        actContact: "Өту: Байланыс",
+        actPrivacy: "Өту: Құпиялық",
+        actGithub: "GitHub ашу",
+        actCareerLensRepo: "CareerLens репозиторийін ашу",
+        actTheme: "Қараңғы / Қағаз тақырыбын ауыстыру",
+        actLangEn: "Тіл: English (EN)",
+        actLangRu: "Тіл: Русский (RU)",
+        actLangKk: "Тіл: Қазақша (KZ)"
       }
     }
   };
