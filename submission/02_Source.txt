@@ -1,2 +1,2 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/Sbrld/tsis01-24B031982
+Vibe platform project: https://github.com/Sbrld/tsis01-24B031982 (built with Antigravity)

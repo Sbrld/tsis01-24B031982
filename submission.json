@@ -1,17 +1,20 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B031982",
+  "full_name": "Sabyrkhanov Aldair",
+  "group": "Tue, 13 - 16",
+  "site_url": "https://24b031982.freedev.app",
+  "repo_url": "https://github.com/Sbrld/tsis01-24B031982",
   "release_tag": "v1.0",
-  "vibe_platform": "",
-  "vibe_project_url": "",
+  "vibe_platform": "Antigravity",
+  "vibe_project_url": "https://github.com/Sbrld/tsis01-24B031982",
   "languages": [
     "kk",
     "ru",
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "InfinityFree free hosting applies an automatic first-visit ?i=1 JavaScript anti-bot cookie redirect (passes seamlessly in real browsers; non-browser HTTP clients receive an interstitial).",
+    "InfinityFree free hosting uses shared SSL and does not allow custom HTTP response headers, so strict Content-Security-Policy and Referrer-Policy are enforced via <meta> tags and the contact form validates locally without a backend server."
+  ]
 }

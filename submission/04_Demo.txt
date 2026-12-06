@@ -1,4 +1,4 @@
-URL: https://
+URL: https://24b031982.freedev.app
 Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+Test credentials: not required
+Known limitations: InfinityFree free tier enforces a first-visit ?i=1 JavaScript anti-bot cookie redirect (transparent in browsers) and does not allow custom HTTP security headers (strict CSP is enforced via <meta> tags; contact form validates client-side only without backend storage).
